@@ -1,0 +1,8 @@
+﻿- type: accessLevel
+  id: Guard
+  name: Стража
+
+- type: accessGroup
+  id: Guard
+  tags:
+  - Guard

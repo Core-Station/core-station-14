@@ -1,0 +1,58 @@
+- type: loadoutGroup
+  id: GuardJumpsuit
+  name: rds-loadout-group-guard-jumpsuit-name
+  loadouts:
+  - GuardJumpsuit
+  - GuardJumpsuitHeavy
+  - GuardJumpsuitOrder
+  - GuardJumpsuitServise
+  - GuardJumpsuitIzgoi
+
+- type: loadoutGroup
+  id: GuardBackpack
+  name: rds-loadout-group-guard-backpack-name
+  loadouts:
+  - GuardBackpack
+  - GuardBackpack80L
+  - GuardSatchel
+  # - GuardSatchelAlt  # TODO Core: item not ported
+  - GuardDuffel
+  # - GuardDuffel15MOLLE
+  # TODO Core: item not ported
+- type: loadoutGroup
+  id: GuardBelt
+  name: rds-loadout-group-guard-belt-name
+  loadouts:
+  - GuardBelt
+  - GuardWebbing
+
+- type: loadoutGroup
+  id: GuardHelmet
+  name: rds-loadout-group-guard-helmet-name
+  minLimit: 0
+  loadouts:
+  - GuardHelmet
+  - GuardHelmetRiot
+  - GuardHelmetIzgoi
+  # - GuardHelmetAltyn
+  # TODO Core: item not ported
+- type: loadoutGroup
+  id: GuardOuterClothing
+  name: rds-loadout-group-guard-outer-clothing-name
+  loadouts:
+  - ArmorWebGuard
+  # - ArmorXenonautenLight  # TODO Core: item not ported
+  # - ArmorUEGVestLight  # TODO Core: item not ported
+  - ArmorGuardBasic
+  - ArmorGuardRiot
+  # - MediumArmourGuard
+  # TODO Core: item not ported
+- type: loadoutGroup
+  id: GuardShoes
+  name: rds-loadout-group-guard-shoes-name
+  loadouts:
+  - CombatJackOrder
+  - CombatBoots
+
+
+
