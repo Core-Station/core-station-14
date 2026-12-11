@@ -72,42 +72,7 @@
   target: FloorSteelDamaged
 
 # 2025-12-12 Corvax
-
-- type: tileAlias
-  id: FloorConcreteOutside
-  target: FloorConcrete
-
-- type: tileAlias
-  id: FloorConcreteOutsideMono
-  target: FloorConcreteMono
-
-- type: tileAlias
-  id: FloorConcreteOutsideSmooth
-  target: FloorConcreteSmooth
-
-- type: tileAlias
-  id: FloorGrayConcreteOutside
-  target: FloorGrayConcrete
-
-- type: tileAlias
-  id: FloorGrayConcreteOutsideMono
-  target: FloorGrayConcreteMono
-
-- type: tileAlias
-  id: FloorGrayConcreteOutsideSmooth
-  target: FloorGrayConcreteSmooth
-
-- type: tileAlias
-  id: FloorOldConcreteOutside
-  target: FloorOldConcrete
-
-- type: tileAlias
-  id: FloorOldConcreteOutsideMono
-  target: FloorOldConcreteMono
-
-- type: tileAlias
-  id: FloorOldConcreteOutsideSmooth
-  target: FloorOldConcreteSmooth
+# Core: *ConcreteOutside aliases removed, RedShooter defines them as real outdoor tiles (_RedShooter/Tiles/floor.yml)
 
 # 2026/07/22
 # The respritening! With this one simple trick, i give 200 mappers a collective aneurysm.

@@ -1,0 +1,26 @@
+- type: department
+  id: Guard
+  name: rds-department-guard-name
+  description: rds-department-guard-description
+  color: "#a64e4e"
+  # Orion-Start
+  weight: -2
+  buttonStyle: ButtonColorCommandDepartment
+  # Orion-End
+  roles:
+  - GuardCadet
+  - GuardOfficer
+  - GuardCommander
+
+
+- type: department
+  id: SCO
+  name: rds-department-sco-name
+  description: rds-department-sco-description
+  color: "#a64e4e"
+  # Orion-Start
+  weight: -1
+  buttonStyle: ButtonColorCommandDepartment
+  # Orion-End
+  roles:
+  - GuardOfficerSCO
