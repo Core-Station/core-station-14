@@ -119,6 +119,8 @@
     range: 3
     sound:
       path: /Audio/Ambience/Objects/light_hum.ogg
+  - type: DarknessProtectionSource # RedShooter - Мрак
+    radius: 6.6
 
 - type: entity
   parent: PoweredLightPostSmallEmpty
