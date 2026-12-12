@@ -81,3 +81,5 @@
     - type: Tag
       tags:
       - Torch
+    - type: DarknessProtectionSource # RedShooter - Мрак
+      radius: 5

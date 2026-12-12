@@ -107,6 +107,8 @@
     price: 40
   - type: IgnitionSource
     temperature: 700
+  - type: DarknessProtectionSource # RedShooter - Мрак
+    radius: 0.6
 
 - type: entity
   parent: [SolutionToolWelder, BaseWelder]
@@ -221,6 +223,8 @@
     enabled: false
     radius: 1.0
     color: orange
+  - type: DarknessProtectionSource # RedShooter - Мрак
+    radius: 0.5
 
 - type: entity
   parent: [SolutionWelder, SolutionTiny]
