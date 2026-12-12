@@ -1,0 +1,37 @@
+# Перенесено из Orion
+- type: Tag
+  id: RDSMagazineHeavyRifleM41
+
+- type: entity
+  parent: BaseItem
+  id: RDSMagazineHeavyRifleM41
+  name: магазин М-41 (5.56мм)
+  suffix: РедШутер
+  components:
+  - type: Tag
+    tags:
+    - RDSMagazineHeavyRifleM41
+  - type: Item
+    size: Normal
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    proto: CartridgeRifle
+    capacity: 150
+    whitelist:
+      tags:
+      - CartridgeRifle
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Sprite
+    sprite: _RedShooter/Objects/Weapons/Guns/Ammunition/Magazines/m41.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 3
+    zeroVisible: false
+  - type: Appearance

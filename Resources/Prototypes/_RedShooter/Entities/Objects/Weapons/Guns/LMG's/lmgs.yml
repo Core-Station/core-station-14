@@ -1,0 +1,56 @@
+# Перенесено из Orion
+- type: entity
+  parent: [BaseWeaponLightMachineGun, BaseSecurityContraband]
+  id: RDSWeaponLightMachineGunM41
+  name: М-41
+  description: Тяжёлый переносной пулемёт для плотного прицельного огня на подавление ценой мобильности и управляемости.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Objects/Weapons/Guns/LMGs/m41/big.rsi
+    scale: 0.9, 0.9
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-0
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _RedShooter/Objects/Weapons/Guns/LMGs/m41/tiny.rsi
+  - type: Item
+    sprite: _RedShooter/Objects/Weapons/Guns/LMGs/m41/tiny.rsi
+  - type: GunWieldBonus
+    minAngle: -30
+    maxAngle: -50
+  - type: Gun
+    angleDecay: 10
+    angleIncrease: 2
+    minAngle: 32
+    maxAngle: 60
+    cameraRecoilScalar: 1.5
+    fireRate: 6
+    soundGunshot:
+      path: /Audio/_RedShooter/Weapons/Guns/m41.ogg
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        startingItem: RDSMagazineHeavyRifleM41
+        insertSound: /Audio/_RedShooter/Weapons/Guns/m60_reload.ogg
+        ejectSound: /Audio/_RedShooter/Weapons/Guns/m60_unload.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - RDSMagazineHeavyRifleM41
+      gun_chamber:
+        startingItem: CartridgeRifle
+        priority: 1
+        whitelist:
+          tags:
+            - CartridgeRifle
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: true
+  - type: Appearance
+  - type: GunRequiresWield
+  - type: HeldSpeedModifier
+    sprintModifier: 0.9

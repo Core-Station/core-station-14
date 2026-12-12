@@ -1,0 +1,107 @@
+# Перенесено из Goob-Station, собрано на ванильных компонентах
+- type: entity
+  parent: [BaseItem, BaseSecurityContraband]
+  id: RDSTelescopicBaton
+  name: телескопическая дубинка
+  description: Компактное и безвредное средство самообороны. Достаточно крепкое, чтобы сбить нападающего с ног.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Objects/Weapons/Melee/telebaton.rsi
+    layers:
+    - state: icon-off
+      map: [ "enum.ToggleableVisuals.Layer" ]
+  - type: Item
+    sprite: _RedShooter/Objects/Weapons/Melee/telebaton.rsi
+    heldPrefix: off
+    size: Small
+    storedRotation: -45
+  - type: ItemToggle
+    soundActivate:
+      path: /Audio/Weapons/telescopicon.ogg
+      params:
+        volume: -2
+    soundDeactivate:
+      path: /Audio/Weapons/telescopicoff.ogg
+      params:
+        volume: -2
+  - type: ItemTogglePrefix
+    prefixOn: on
+    prefixOff: off
+  - type: ComponentToggler
+    components:
+    - type: DisarmMalus
+      malus: 0.6
+  - type: ItemToggleMeleeWeapon
+    activatedSoundOnHit:
+      path: /Audio/_RedShooter/Weapons/Baton/woodhit.ogg
+      params:
+        variation: 0.250
+    activatedDamage:
+      types:
+        Blunt: 12
+  - type: ItemToggleSize
+    activatedSize: Normal
+  - type: UseDelay
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    bluntStaminaDamageFactor: 1.5
+    damage:
+      types:
+        Blunt: 1
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.ToggleableVisuals.Enabled:
+        enum.ToggleableVisuals.Layer:
+          True: { state: icon }
+          False: { state: icon-off }
+  - type: Clothing
+    sprite: _RedShooter/Objects/Weapons/Melee/telebaton.rsi
+    quickEquip: false
+    slots:
+    - Belt
+  - type: Tag
+    tags:
+    - SecBeltEquip
+
+- type: entity
+  parent: RDSTelescopicBaton
+  id: RDSContractorBaton
+  name: дубинка контрактника
+  description: Компактная специализированная дубинка. Бьёт лёгкими электрическими разрядами.
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Objects/Weapons/Melee/contractor_baton.rsi
+    layers:
+    - state: icon-off
+      map: [ "enum.ToggleableVisuals.Layer" ]
+  - type: Item
+    sprite: _RedShooter/Objects/Weapons/Melee/contractor_baton.rsi
+    heldPrefix: off
+    size: Small
+    storedRotation: -45
+  - type: Clothing
+    sprite: _RedShooter/Objects/Weapons/Melee/contractor_baton.rsi
+  - type: ItemToggle
+    soundActivate:
+      path: /Audio/_RedShooter/Weapons/Baton/contractorbatonextend.ogg
+    soundDeactivate:
+      path: /Audio/_RedShooter/Weapons/Baton/contractorbatonextend.ogg
+  - type: ItemToggleMeleeWeapon
+    activatedSoundOnHit:
+      path: /Audio/_RedShooter/Weapons/Baton/contractorbatonhit.ogg
+      params:
+        variation: 0.250
+    activatedDamage:
+      types:
+        Shock: 5
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    bluntStaminaDamageFactor: 0
+    damage:
+      types:
+        Blunt: 1
+  - type: StaminaDamageOnHitRequiresToggle
+  - type: StaminaDamageOnHit
+    damage: 85

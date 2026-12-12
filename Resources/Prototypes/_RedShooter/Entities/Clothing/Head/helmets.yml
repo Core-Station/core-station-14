@@ -79,3 +79,57 @@
   - type: HideLayerClothing
     layers:
       Hair: HEAD
+
+# Перенесено из Orion
+- type: entity
+  parent: ClothingHeadHelmetArmoredBase
+  id: RDSClothingHeadHelmetAltyn
+  name: шлем Алтын
+  description: Бронированный шлем из титана с забралом.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Clothing/Head/Helmets/altyn.rsi
+  - type: Clothing
+    sprite: _RedShooter/Clothing/Head/Helmets/altyn.rsi
+  - type: IngestionBlocker
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.4
+        Slash: 0.25
+        Piercing: 0.3
+        Heat: 0.4
+
+- type: entity
+  parent: ClothingHeadHelmetArmoredBase
+  id: RDSClothingHeadHelmetUEGBallistic
+  name: баллистический шлем UEG
+  description: Обычный баллистический шлем.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Clothing/Head/Helmets/ueg_ballistic.rsi
+  - type: Clothing
+    sprite: _RedShooter/Clothing/Head/Helmets/ueg_ballistic.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.4
+        Slash: 0.4
+        Piercing: 0.3
+        Heat: 0.5
+  - type: ExplosionResistance
+    damageCoefficient: 0.6
+
+- type: entity
+  parent: [ClothingHeadHelmetSwat, BaseMinorContraband]
+  id: RDSClothingHeadHelmetSwatSeparatist
+  name: штурмовой шлем сепаратистов
+  description: Крайне прочный шлем военизированных формирований с чёрно-оранжевыми полосами.
+  suffix: Сепаратисты
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Clothing/Head/Helmets/separatist_swat.rsi
+  - type: Clothing
+    sprite: _RedShooter/Clothing/Head/Helmets/separatist_swat.rsi

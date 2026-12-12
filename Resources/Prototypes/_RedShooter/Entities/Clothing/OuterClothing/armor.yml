@@ -83,3 +83,75 @@
   - type: GroupExamine
   - type: StaminaResistance # Goobstation
     damageCoefficient: 0.6
+
+# Перенесено из Orion
+- type: entity
+  parent: ClothingOuterArmorBase
+  id: RDSClothingOuterArmorXenonautenLight
+  name: лёгкая бронеплита XN-L
+  description: Бронежилет XN-L, он же Ксенонаутен. Модульный жилет для работы в любых условиях. Лёгкий вариант.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Clothing/OuterClothing/Armor/chestplate_light.rsi
+  - type: Clothing
+    sprite: _RedShooter/Clothing/OuterClothing/Armor/chestplate_light.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.4
+        Heat: 0.7
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+
+- type: entity
+  parent: ClothingOuterArmorBase
+  id: RDSClothingOuterArmorXenonautenMedium
+  name: средняя бронеплита XN-M
+  description: Бронежилет XN-M, он же Ксенонаутен. Модульный жилет для работы в любых условиях. Средний вариант.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Clothing/OuterClothing/Armor/chestplate_medium.rsi
+  - type: Clothing
+    sprite: _RedShooter/Clothing/OuterClothing/Armor/chestplate_medium.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.4
+        Slash: 0.4
+        Piercing: 0.4
+        Heat: 0.5
+  - type: ExplosionResistance
+    damageCoefficient: 0.8
+  - type: Item
+    size: Huge
+  - type: ClothingSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
+
+- type: entity
+  parent: ClothingOuterArmorBase
+  id: RDSClothingOuterArmorUEGVestLight
+  name: лёгкий бронежилет UEG
+  description: Синтетический бронежилет с баллистическими пластинами.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Clothing/OuterClothing/Armor/ueg_vest_light.rsi
+  - type: Clothing
+    sprite: _RedShooter/Clothing/OuterClothing/Armor/ueg_vest_light.rsi
+
+- type: entity
+  parent: ClothingOuterArmorBase
+  id: RDSClothingOuterArmorUEGVestMedical
+  name: медицинский бронежилет UEG
+  description: Бронежилет медика с маленькими кармашками для маленьких вещей.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Clothing/OuterClothing/Armor/ueg_vest_medical.rsi
+  - type: Clothing
+    sprite: _RedShooter/Clothing/OuterClothing/Armor/ueg_vest_medical.rsi

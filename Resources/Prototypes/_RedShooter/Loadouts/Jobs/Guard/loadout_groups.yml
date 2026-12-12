@@ -15,7 +15,7 @@
   - GuardBackpack
   - GuardBackpack80L
   - GuardSatchel
-  # - GuardSatchelAlt  # TODO Core: item not ported
+  - GuardSatchelAlt
   - GuardDuffel
   # - GuardDuffel15MOLLE
   # TODO Core: item not ported
@@ -34,19 +34,17 @@
   - GuardHelmet
   - GuardHelmetRiot
   - GuardHelmetIzgoi
-  # - GuardHelmetAltyn
-  # TODO Core: item not ported
+  - GuardHelmetAltyn
 - type: loadoutGroup
   id: GuardOuterClothing
   name: rds-loadout-group-guard-outer-clothing-name
   loadouts:
   - ArmorWebGuard
-  # - ArmorXenonautenLight  # TODO Core: item not ported
-  # - ArmorUEGVestLight  # TODO Core: item not ported
+  - ArmorXenonautenLight
+  - ArmorUEGVestLight
   - ArmorGuardBasic
   - ArmorGuardRiot
-  # - MediumArmourGuard
-  # TODO Core: item not ported
+  - MediumArmourGuard
 - type: loadoutGroup
   id: GuardShoes
   name: rds-loadout-group-guard-shoes-name

@@ -44,16 +44,15 @@
   equipment:
     head: RDSClothingHeadHelmetIzgoi
 
-# TODO Core: item not present in this build (was missing in the old build too)
-# - type: loadout
-#   id: GuardHelmetAltyn
-#   effects:
-#   - !type:GroupLoadoutEffect
-#     proto: GuardAltyn
-#   equipment:
-#     head: ClothingHeadHelmetAltyn
-# 
-# # Jumpsuit
+- type: loadout
+  id: GuardHelmetAltyn
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GuardAltyn
+  equipment:
+    head: RDSClothingHeadHelmetAltyn
+
+# Jumpsuit
 - type: loadout
   id: GuardJumpsuit
   equipment:
@@ -98,17 +97,16 @@
   equipment:
     back: RDSClothingBackpackGuardSatchel
 
-# TODO Core: item not present in this build (was missing in the old build too)
+# TODO Core: duffel 15 MOLLE not found in any available build
 # - type: loadout
 #   id: GuardDuffel15MOLLE
 #   equipment:
 #     back: ClothingBackpackDuffelTomato15MOLLE
 
-# TODO Core: item not present in this build (was missing in the old build too)
-# - type: loadout
-#   id: GuardSatchelAlt
-#   equipment:
-#     back: ClothingBackpackSatchelInteQ
+- type: loadout
+  id: GuardSatchelAlt
+  equipment:
+    back: RDSClothingBackpackSatchelSeparatist
 
 - type: loadout
   id: GuardDuffel
@@ -132,17 +130,15 @@
   equipment:
     outerClothing: RDSClothingOuterVestWebGuard
 
-# TODO Core: item not present in this build (was missing in the old build too)
-# - type: loadout
-#   id: ArmorXenonautenLight
-#   equipment:
-#     outerClothing: ClothingOuterArmorXenonautenLight
+- type: loadout
+  id: ArmorXenonautenLight
+  equipment:
+    outerClothing: RDSClothingOuterArmorXenonautenLight
 
-# TODO Core: item not present in this build (was missing in the old build too)
-# - type: loadout
-#   id: ArmorUEGVestLight
-#   equipment:
-#     outerClothing: ClothingOuterArmorUEGVestLight
+- type: loadout
+  id: ArmorUEGVestLight
+  equipment:
+    outerClothing: RDSClothingOuterArmorUEGVestLight
 
 - type: loadout
   id: ArmorGuardBasic
@@ -159,16 +155,15 @@
   equipment:
     outerClothing: ClothingOuterArmorBulletproof
 
-# TODO Core: item not present in this build (was missing in the old build too)
-# - type: loadout
-#   id: MediumArmourGuard
-#   effects:
-#   - !type:GroupLoadoutEffect
-#     proto: GuardAltyn
-#   equipment:
-#     outerClothing: ClothingOuterArmorXenonautenMedium
-# 
-# # Shoes
+- type: loadout
+  id: MediumArmourGuard
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GuardAltyn
+  equipment:
+    outerClothing: RDSClothingOuterArmorXenonautenMedium
+
+# Shoes
 - type: loadout
   id: CombatJackOrder
   equipment:

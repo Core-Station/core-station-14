@@ -23,5 +23,5 @@
   storage:
     back:
     - Flash
-    # - TelescopicBaton # Goobstation  # TODO Core: item not ported
+    - RDSTelescopicBaton # Goobstation
     # - StationCharter

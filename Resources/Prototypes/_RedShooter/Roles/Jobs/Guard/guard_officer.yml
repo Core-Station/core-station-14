@@ -19,7 +19,7 @@
     eyes: ClothingEyesGlassesCommand
     id: RDSPassportGuard
     ears: RDSClothingHeadsetGuard
-    # pocket1: ContractorBaton  # TODO Core: item not ported
+    pocket1: RDSContractorBaton
   storage:
     back:
     - Flash
