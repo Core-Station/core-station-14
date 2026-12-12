@@ -53,6 +53,8 @@
         layer:
         - WallLayer
   - type: Appearance
+  - type: DarknessProtectionSource # RedShooter - Мрак
+    radius: 4
 
 - type: entity
   parent: BaseStructure
