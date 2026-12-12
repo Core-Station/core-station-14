@@ -22,18 +22,18 @@
       RDSClothingOuterVestWebGuard: 10
       RDSClothingOuterVestGuardShadowMRKS: 10
       ClothingOuterArmorBasic: 10
-      # ClothingOuterArmorUEGVestMedical: 10  # TODO Core: item not ported
+      RDSClothingOuterArmorUEGVestMedical: 10
       RDSClothingOuterArmorGuardRiot: 10
       ClothingOuterArmorBasicSlim: 10
-      # ClothingOuterArmorUEGVestLight: 10  # TODO Core: item not ported
+      RDSClothingOuterArmorUEGVestLight: 10
       RDSClothingHeadHelmetGuardRiot: 10
       RDSClothingHeadHelmetGuardSfera: 10
       ClothingHeadHelmetRiot: 10
       RDSClothingHeadHelmetGuard: 10
-      # ClothingHeadHelmetUEGBallistic: 10  # TODO Core: item not ported
-      # ClothingHeadHelmetSwatInteQ: 10  # TODO Core: item not ported
+      RDSClothingHeadHelmetUEGBallistic: 10
+      RDSClothingHeadHelmetSwatSeparatist: 10
       CombatKnife: 10
-      # ContractorBaton: 10  # TODO Core: item not ported
+      RDSContractorBaton: 10
       BoxFlare: 10
       GlowstickYellow: 10
       GlowstickBase: 10

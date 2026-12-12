@@ -1,14 +1,27 @@
-# TODO Core: RDSVehicleMotorbike was never implemented (missing in the old build too)
-# - type: entity
-#   name: Motobike Spawner
-#   id: RDSSpawnVehicleMotorbike
-#   parent: MarkerBase
-#   components:
-#   - type: Sprite
-#     layers:
-#       - state: green
-#       - sprite: _RedShooter/Objects/Vehicles/motorbike.rsi
-#         state: keys
-#   - type: ConditionalSpawner
-#     prototypes:
-#       - RDSVehicleMotorbike
+- type: entity
+  name: Motobike Spawner
+  id: RDSSpawnVehicleMotorbike
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _RedShooter/Objects/Vehicles/motorbike.rsi
+        state: keys
+  - type: ConditionalSpawner
+    prototypes:
+      - RDSVehicleMotorbike
+
+- type: entity
+  name: Motobike Keys Spawner
+  id: RDSSpawnVehicleKeyMotorbike
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _RedShooter/Objects/Vehicles/motorbike.rsi
+        state: keys
+  - type: ConditionalSpawner
+    prototypes:
+      - RDSVehicleKeyMotorbike

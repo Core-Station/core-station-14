@@ -1,0 +1,4 @@
+- files: ["mp7.ogg", "mp5_reload.ogg", "mp5_unload.ogg", "m41.ogg", "m60_reload.ogg", "m60_unload.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from Orion-Station-14 (Resources/Audio/_Orion/Weapons/Guns), no upstream attribution was provided there."
+  source: "https://github.com/AtaraxiaSpaceFoundation/Orion-Station-14"

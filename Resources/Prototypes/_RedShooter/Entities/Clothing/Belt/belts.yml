@@ -39,3 +39,28 @@
   - type: Clothing
     sprite: _RedShooter/Clothing/Belt/guardianwebbing.rsi
     renderOrder: 10
+
+# Перенесено из Orion
+- type: entity
+  parent: [BaseMinorContraband, ClothingBeltStorageBase]
+  id: RDSClothingBeltSeparatistWebbing
+  name: боевая разгрузка сепаратистов
+  description: Универсальная нагрудная разгрузка для оружия и боеприпасов.
+  suffix: Сепаратисты
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Clothing/Belt/separatist_webbing.rsi
+  - type: Clothing
+    sprite: _RedShooter/Clothing/Belt/separatist_webbing.rsi
+
+- type: entity
+  parent: [BaseMinorContraband, ClothingBeltStorageBase]
+  id: RDSClothingBeltSeparatistDropPouch
+  name: набедренный подсумок сепаратистов
+  description: Улучшенная разгрузка для хранения разных предметов.
+  suffix: Сепаратисты
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Clothing/Belt/separatist_droppouch.rsi
+  - type: Clothing
+    sprite: _RedShooter/Clothing/Belt/separatist_droppouch.rsi

@@ -1,0 +1,81 @@
+- type: Tag
+  id: RDSMotorbikeKeys
+
+- type: entity
+  id: RDSVehicleMotorbike
+  parent: BaseVehicleStrap
+  name: мотоцикл
+  description: Быстрый и шумный двухколёсный транспорт.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Objects/Vehicles/motorbike.rsi
+    drawdepth: Mobs
+    layers:
+    - state: vehicle
+  - type: Vehicle
+  - type: VehicleHandBlocker
+  - type: GenericKeyedVehicle
+    containerId: key_slot
+    keyWhitelist:
+      tags:
+      - RDSMotorbikeKeys
+  - type: UnpoweredFlashlight
+  - type: PointLight
+    enabled: false
+    radius: 3.5
+    softness: 2
+    lightMask: ConeSingle
+    autoRot: true
+  - type: GravityAffected
+  - type: MovementSpeedModifier
+    weightlessModifier: 0
+    acceleration: 2
+    friction: 2
+    frictionNoInput: 6
+    baseWalkSpeed: 5
+    baseSprintSpeed: 7.5
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 250
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalGlassBreak
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Strap
+    buckleOffset: "0.01,0.15"
+    modifyBuckleDrawDepth: false
+  - type: ItemSlots
+    slots:
+      key_slot:
+        name: vehicle-slot-component-slot-name-keys
+        whitelist:
+          tags:
+          - RDSMotorbikeKeys
+        insertSound:
+          path: /Audio/Effects/Vehicle/vehiclestartup.ogg
+          params:
+            volume: -3
+  - type: ContainerContainer
+    containers:
+      key_slot: !type:ContainerSlot
+
+- type: entity
+  parent: BaseItem
+  id: RDSVehicleKeyMotorbike
+  name: ключи от мотоцикла
+  description: Ключи с брелоком.
+  suffix: РедШутер
+  components:
+  - type: Sprite
+    sprite: _RedShooter/Objects/Vehicles/motorbike.rsi
+    state: keys
+  - type: Item
+    size: Small
+  - type: Tag
+    tags:
+    - RDSMotorbikeKeys

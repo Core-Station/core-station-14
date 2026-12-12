@@ -2,15 +2,15 @@
   id: SeparA
   equipment:
     jumpsuit: RDSClothingUniformJumpsuitSeparat
-#    outerClothing: ClothingOuterArmorUEGVestLight
-#    suitstorage: WeaponSubMachineGunInteQSMG
-#    back: ClothingBackpackSatchelInteQ
+    outerClothing: RDSClothingOuterArmorUEGVestLight
+    suitstorage: RDSWeaponSubMachineGunSeparatist
+    back: RDSClothingBackpackSatchelSeparatist
     shoes: ClothingShoesBootsSyndieFilled
     gloves: ClothingHandsGlovesColorBlack
     mask: RDSClothingMaskGuardianCoif
     eyes: ClothingEyesGlassesCheapSunglasses
     head: ClothingHeadHatGreyFlatcap
-#    belt: ClothingBeltInteQDropPouchSeparAFilled
+    belt: RDSClothingBeltSeparatistDropPouchFilled
     pocket1: RadioHandheld
     pocket2: WeaponPistolViper
   storage:
@@ -22,7 +22,7 @@
   id: SeparB
   equipment:
     jumpsuit: RDSClothingUniformJumpsuitSeparat
-    # outerClothing: ClothingOuterArmorXenonautenMedium  # TODO Core: item not ported
+    outerClothing: RDSClothingOuterArmorXenonautenMedium
     suitstorage: WeaponRifleAk
     back: RDSClothingGuardBackpack
     shoes: ClothingShoesBootsSyndieFilled
@@ -30,7 +30,7 @@
     mask: RDSClothingMaskGasSeparat
     eyes: RDSClothingEyesBallisticGlassesGuard
     head: RDSClothingHeadHelmetGuardSfera
-#    belt: ClothingBeltInteQWebbingSeparBFilled
+    belt: RDSClothingBeltSeparatistWebbingFilled
     pocket1: RadioHandheld
     pocket2: WeaponPistolViper
   storage:
@@ -43,13 +43,13 @@
   equipment:
     jumpsuit: RDSClothingUniformJumpsuitSeparat
     outerClothing: RDSClothingOuterGuardArmorHeavy
-#    suitstorage: WeaponRifleM41
+    suitstorage: RDSWeaponLightMachineGunM41
     back: RDSClothingBackpackGuard80L
     shoes: ClothingShoesBootsSyndieFilled
     gloves: ClothingHandsGlovesColorBlack
     mask: RDSClothingMaskGasSeparat
     eyes: ClothingEyesGlassesCheapSunglasses
-#    head: ClothingHeadHelmetAltyn
+    head: RDSClothingHeadHelmetAltyn
     belt: ClothingBeltMilitaryWebbingGrenadeFilled
     pocket1: RadioHandheld
     pocket2: WeaponPistolViper
@@ -57,4 +57,4 @@
     back:
     - MedkitFilled
     - BoxFlare
-#    - MagazineBoxRifleBig
+    - RDSMagazineHeavyRifleM41
