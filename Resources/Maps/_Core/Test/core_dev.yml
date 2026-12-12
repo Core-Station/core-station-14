@@ -12593,7 +12593,7 @@ entities:
     - type: Transform
       pos: 7.5,33.5
       parent: 2
-- proto: PortalGate
+- proto: PortalGateDebugToPlanet
   entities:
   - uid: 2282
     components:
