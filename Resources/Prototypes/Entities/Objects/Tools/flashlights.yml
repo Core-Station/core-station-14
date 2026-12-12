@@ -75,6 +75,8 @@
     quickEquip: false
     slots:
       - Belt
+  - type: DarknessProtectionSource # RedShooter - Мрак
+    radius: 2
 
 - type: entity
   name: seclite

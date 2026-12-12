@@ -177,6 +177,8 @@
       path: /Audio/Ambience/Objects/light_hum.ogg
 
 #LED lights
+  - type: DarknessProtectionSource # RedShooter - Мрак
+    radius: 6.6
 - type: entity
   parent: Poweredlight
   id: PoweredlightLED
@@ -353,6 +355,8 @@
       types:
         Heat: 1
     popupText: powered-light-component-burn-hand
+  - type: DarknessProtectionSource # RedShooter - Мрак
+    radius: 5
 
 - type: entity
   parent: PoweredSmallLightEmpty
@@ -385,6 +389,8 @@
     color: "#ba473f"
   - type: PoweredLight
     hasLampOnSpawn: DimLightBulb
+  - type: DarknessProtectionSource # RedShooter - Мрак
+    radius: 2.5
 
 - type: entity
   parent: PoweredSmallLightEmpty
