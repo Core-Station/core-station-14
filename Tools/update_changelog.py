@@ -102,7 +102,7 @@ def main():
             new_data[key] = value
 
     with open(args.changelog_file, "w", encoding="utf-8-sig") as f:
-        yaml.safe_dump(new_data, f)
+        yaml.safe_dump(new_data, f, allow_unicode=True)
 
 
 main()
