@@ -182,7 +182,7 @@ public sealed partial class DarknessSystem : EntitySystem
     /// </summary>
     public bool IsInDarkness(EntityUid uid)
     {
-        if (!TryComp<TransformComponent>(uid, out var xform))
+        if (!TryComp(uid, out TransformComponent? xform))
             return false;
 
         // 1. Suppressor всегда побеждает.
@@ -228,7 +228,7 @@ public sealed partial class DarknessSystem : EntitySystem
         if (!_container.IsEntityInContainer(sourceUid))
             return true;
 
-        if (!TryComp<TransformComponent>(sourceUid, out var xform))
+        if (!TryComp(sourceUid, out TransformComponent? xform))
             return false;
 
         var parent = xform.ParentUid;
@@ -384,7 +384,7 @@ public sealed partial class DarknessSystem : EntitySystem
 
     private bool IsProtectedBySource(EntityUid uid)
     {
-        if (!TryComp<TransformComponent>(uid, out var xform))
+        if (!TryComp(uid, out TransformComponent? xform))
             return false;
 
         var query = EntityQueryEnumerator<DarknessProtectionSourceComponent, TransformComponent>();
