@@ -16,3 +16,42 @@
   id: 1
   time: '2026-12-17T15:21:28.0000000+00:00'
   url: https://github.com/Wormix-Station/space-station-14/pull/26
+- author: sablerti
+  changes:
+  - message: 'Ксенобиология: консоли управления и заказов, камеры наблюдения за слаймами,
+      сканер слаймов, ксенованакуум с баком, слаймо-упаковщик, ксенобаг, шприцы-nozzle,
+      измельчитель слаймов, переработчик обезьян.'
+    type: Add
+  - message: 'Зелья: мутация, смена пола и имени (через окно согласия), пересадка
+      разума, разум, огнестойкость, скорость, стероиды, стабилизатор, блюспейс-радио,
+      усилитель экстракта.'
+    type: Add
+  - message: Экстракты слаймов T0–T4, 22 вида, с реакциями.
+    type: Add
+  - message: ИИ слаймов с размножением и приручением, звуки, отображение стадии роста.
+    type: Add
+  - message: 'Новое тело слаймолюдей: кастомные кости, органы, глаза и маркировки.'
+    type: Add
+  - message: Блюспейс-кристалл как материал; полы bluespace/sepia, шейдеры bluespace/metallic/sepia,
+      рецепты латхе.
+    type: Add
+  - message: Гайдбук «Ксенобиология» с описанием реакций.
+    type: Add
+  - message: Иммунитет к погоде и давлению, ForcedStealth, GrantComponents, HealOnHolding,
+      эффекты ChangeFaction, DoSmoke, IgniteNearby, KnockdownNearby, ScrambleNearby,
+      RandomTeleportNearby, SpeciesChange.
+    type: Add
+  - message: Сущности с иммунитетом к давлению не получают баротравму.
+    type: Tweak
+  id: 2
+  time: '2026-12-18T08:55:02.0000000+00:00'
+  url: https://github.com/Wormix-Station/space-station-14/pull/34
+- author: GleckBruh
+  changes:
+  - message: Новая причёска или борода берёт цвет текущей или последней снятой.
+    type: Fix
+  - message: Уши Вульпканинов можно снять.
+    type: Tweak
+  id: 3
+  time: '2026-12-18T08:55:23.0000000+00:00'
+  url: https://github.com/Wormix-Station/space-station-14/pull/33

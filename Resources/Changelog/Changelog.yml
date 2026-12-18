@@ -1,5 +1,19 @@
-﻿AdminOnly: false
+AdminOnly: false
 Entries:
+- author: MidZik
+  changes:
+  - message: Shimmer effect on an invisible ninja, stealth cardboard box, and invisible crate is now much subtler.
+    type: Tweak
+  id: 9850
+  time: '2026-07-17T16:41:29.0000000+00:00'
+  url: https://github.com/space-wizards/space-station-14/pull/35575
+- author: Steffo99
+  changes:
+  - message: Improved the graphics of Space Villain!
+    type: Tweak
+  id: 9851
+  time: '2026-07-17T16:50:08.0000000+00:00'
+  url: https://github.com/space-wizards/space-station-14/pull/40963
 - author: Steffo99
   changes:
   - message: Added functionality to the LMTR wire of Space Villain!
@@ -65,8 +79,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44741
 - author: whatston3
   changes:
-  - message: Revenants are now teleported by portals on collision, and can traverse
-      through portals via alt-click/right-click.
+  - message: Revenants are now teleported by portals on collision, and can traverse through portals via alt-click/right-click.
     type: Add
   id: 9861
   time: '2026-07-18T03:44:30.0000000+00:00'
@@ -87,8 +100,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44708
 - author: Princess-Cheeseballs
   changes:
-  - message: Skeletons have been made weaker to brute damage, and now gib at 100 damage
-      instead of 150.
+  - message: Skeletons have been made weaker to brute damage, and now gib at 100 damage instead of 150.
     type: Tweak
   - message: Skeletons are now flammable.
     type: Tweak
@@ -111,8 +123,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/43110
 - author: puwa-puwa
   changes:
-  - message: Lockable machines (such as emitters) must now be unlocked before being
-      deconstructed
+  - message: Lockable machines (such as emitters) must now be unlocked before being deconstructed
     type: Tweak
   id: 9867
   time: '2026-07-18T05:16:45.0000000+00:00'
@@ -126,8 +137,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/43527
 - author: whatston3
   changes:
-  - message: The ore processor produces the correct amount of refined material when
-      smelting in batches.
+  - message: The ore processor produces the correct amount of refined material when smelting in batches.
     type: Fix
   id: 9869
   time: '2026-07-18T19:11:15.0000000+00:00'
@@ -141,8 +151,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/39769
 - author: Hitlinemoss
   changes:
-  - message: More names have been added to the pool of random names for borgs, dragons,
-      the station AI, syndicate agents, and xenoborgs.
+  - message: More names have been added to the pool of random names for borgs, dragons, the station AI, syndicate agents, and xenoborgs.
     type: Add
   id: 9871
   time: '2026-07-18T21:52:46.0000000+00:00'
@@ -151,16 +160,14 @@ Entries:
   changes:
   - message: A new "Assistive items" loadout tab has been added.
     type: Add
-  - message: Canes have been moved from the "Trinkets" loadout tab to the "Assistive
-      items" tab.
+  - message: Canes have been moved from the "Trinkets" loadout tab to the "Assistive items" tab.
     type: Tweak
   id: 9872
   time: '2026-07-19T00:40:20.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/41264
 - author: Absotively
   changes:
-  - message: Battlecry changes don't require pressing enter, are visible on battlecry
-      window reopen
+  - message: Battlecry changes don't require pressing enter, are visible on battlecry window reopen
     type: Tweak
   - message: Can't enter too-long battlecry that then gets cut off
     type: Tweak
@@ -169,8 +176,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/40337
 - author: Varen
   changes:
-  - message: Dual-port air vents now function as expected with air alarms, without
-      other device linking
+  - message: Dual-port air vents now function as expected with air alarms, without other device linking
     type: Tweak
   id: 9874
   time: '2026-07-19T01:46:21.0000000+00:00'
@@ -186,30 +192,25 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/38528
 - author: '[redacted]'
   changes:
-  - message: Fake mindshield implant now shows a pop-up when toggled on or off, including
-      when auto-toggled by the Chameleon implant controller.
+  - message: Fake mindshield implant now shows a pop-up when toggled on or off, including when auto-toggled by the Chameleon implant controller.
     type: Fix
   id: 9876
   time: '2026-07-19T21:04:03.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/43100
 - author: AsnDen
   changes:
-  - message: Trash bag of holding was added. It can store 4 times more trash then
-      general trash bag and can be researched by RnD.
+  - message: Trash bag of holding was added. It can store 4 times more trash then general trash bag and can be researched by RnD.
     type: Add
   - message: Now it is impossible to store trash bags in backpacks.
     type: Tweak
-  - message: Visual bag with mop and bucket overlapping on janitorial trolley was
-      fixed.
+  - message: Visual bag with mop and bucket overlapping on janitorial trolley was fixed.
     type: Fix
   id: 9877
   time: '2026-07-19T21:06:16.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/39416
 - author: Hitlinemoss
   changes:
-  - message: Nanotrasen's standard-issue survival boxes are now smaller, but no longer
-      contain food, water bottles, or emergency flares. (Survival boxes used by nukies
-      and wizards remain the same.)
+  - message: Nanotrasen's standard-issue survival boxes are now smaller, but no longer contain food, water bottles, or emergency flares. (Survival boxes used by nukies and wizards remain the same.)
     type: Tweak
   id: 9878
   time: '2026-07-19T22:52:06.0000000+00:00'
@@ -223,35 +224,28 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/39264
 - author: ketufaispikinut
   changes:
-  - message: Added guardians (holoparasites) for wizards that can be bought for 2
-      Wiz€oin™.
+  - message: Added guardians (holoparasites) for wizards that can be bought for 2 Wiz€oin™.
     type: Add
   id: 9880
   time: '2026-07-20T00:45:01.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44624
 - author: Hitlinemoss
   changes:
-  - message: Several crates available from the request console have been consolidated
-      for the sake of convenience.
+  - message: Several crates available from the request console have been consolidated for the sake of convenience.
     type: Tweak
-  - message: The textiles crate has been replaced by the cloth crate, containing 90
-      cloth.
+  - message: The textiles crate has been replaced by the cloth crate, containing 90 cloth.
     type: Tweak
-  - message: In the request console, raw bar/kitchen ingredients have been moved from
-      the Food tab to the Service tab.
+  - message: In the request console, raw bar/kitchen ingredients have been moved from the Food tab to the Service tab.
     type: Tweak
-  - message: In the request console, various janitorial supplies have been moved from
-      the Service tab to the new Janitorial tab.
+  - message: In the request console, various janitorial supplies have been moved from the Service tab to the new Janitorial tab.
     type: Tweak
-  - message: In the request console, EVA gear and shuttle parts are now found in the
-      new Space tab.
+  - message: In the request console, EVA gear and shuttle parts are now found in the new Space tab.
     type: Tweak
   - message: Fixed a handful of request console items being in the wrong tab.
     type: Fix
   - message: The radiation protection crate no longer contains vodka or shot glasses.
     type: Remove
-  - message: The boxes crate and security supplies crate have been removed from the
-      cargo request console.
+  - message: The boxes crate and security supplies crate have been removed from the cargo request console.
     type: Remove
   id: 9881
   time: '2026-07-20T02:36:38.0000000+00:00'
@@ -302,8 +296,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/38108
 - author: whatston3
   changes:
-  - message: Pipes no longer take longer to reanchor after unanchoring while at high
-      pressure.
+  - message: Pipes no longer take longer to reanchor after unanchoring while at high pressure.
     type: Fix
   id: 9888
   time: '2026-07-22T23:35:41.0000000+00:00'
@@ -345,43 +338,37 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44617
 - author: SlamBamActionman
   changes:
-  - message: Being drunk/suffering from bloodloss now causes movement impairments,
-      making it harder to walk straight.
+  - message: Being drunk/suffering from bloodloss now causes movement impairments, making it harder to walk straight.
     type: Add
   id: 9894
   time: '2026-07-14T10:47:09.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44652
 - author: B_Kirill, mirrorcult
   changes:
-  - message: Wall-mounted entities are now only visible from the side of the wall
-      they are attached to.
+  - message: Wall-mounted entities are now only visible from the side of the wall they are attached to.
     type: Tweak
   id: 9895
   time: '2026-07-19T04:58:45.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/43476
 - author: ArtisticRoomba
   changes:
-  - message: Fixed a bug that made you unable to stack radiators on other atmospherics
-      devices.
+  - message: Fixed a bug that made you unable to stack radiators on other atmospherics devices.
     type: Fix
   id: 9896
   time: '2026-07-24T07:34:06.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44886
 - author: Dogbone10
   changes:
-  - message: Bluespace bags can now fit Ginormous items, HOWEVER they've had their
-      size slightly reduced.
+  - message: Bluespace bags can now fit Ginormous items, HOWEVER they've had their size slightly reduced.
     type: Tweak
-  - message: Marked unique backpacks (syndicate filled ones mostly) with the Backpack
-      tag.
+  - message: Marked unique backpacks (syndicate filled ones mostly) with the Backpack tag.
     type: Fix
   id: 9897
   time: '2026-07-24T15:20:40.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/43294
 - author: whatston3
   changes:
-  - message: Light bulbs and tubes once again break into glass shards when sufficiently
-      damaged.
+  - message: Light bulbs and tubes once again break into glass shards when sufficiently damaged.
     type: Fix
   id: 9898
   time: '2026-07-24T23:00:39.0000000+00:00'
@@ -395,45 +382,37 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/36259
 - author: SlamBamActionman
   changes:
-  - message: Fixed windoors not closing if something was occupying the same tile but
-      not intersecting the windoor.
+  - message: Fixed windoors not closing if something was occupying the same tile but not intersecting the windoor.
     type: Fix
   id: 9900
   time: '2026-07-25T19:30:43.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44081
 - author: Mehnix
   changes:
-  - message: Artifact nodes with multiple triggers now have a popup when each trigger
-      is activated successfully.
+  - message: Artifact nodes with multiple triggers now have a popup when each trigger is activated successfully.
     type: Tweak
   id: 9901
   time: '2026-07-25T21:23:18.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44909
 - author: ArtisticRoomba
   changes:
-  - message: Disposals units, mailing units, and toilets now dynamically consume power
-      depending on if they are working or not. This has dropped the idle power draw
-      of stations drastically.
+  - message: Disposals units, mailing units, and toilets now dynamically consume power depending on if they are working or not. This has dropped the idle power draw of stations drastically.
     type: Tweak
   id: 9902
   time: '2026-07-26T07:46:41.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44113
 - author: Princess-Cheeseballs
   changes:
-  - message: Electric grille heat amounts have been changed to 3000W for low, 6000W
-      for medium, and 12000W for high up from 800W for low, 1600W for medium, and
-      2400W for high. However its heat is now divided between the items being cooked.
+  - message: Electric grille heat amounts have been changed to 3000W for low, 6000W for medium, and 12000W for high up from 800W for low, 1600W for medium, and 2400W for high. However its heat is now divided between the items being cooked.
     type: Tweak
-  - message: Cryo chems now heat up the user when metabolizing, but the temperature
-      needed for them to work is now 273K/0C.
+  - message: Cryo chems now heat up the user when metabolizing, but the temperature needed for them to work is now 273K/0C.
     type: Tweak
   id: 9903
   time: '2026-07-26T08:12:20.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/42785
 - author: sudobeans
   changes:
-  - message: Fixed bug where metamorphic glasses of some liquids (e.g. water) appeared
-      to be empty.
+  - message: Fixed bug where metamorphic glasses of some liquids (e.g. water) appeared to be empty.
     type: Fix
   id: 9904
   time: '2026-07-26T08:45:18.0000000+00:00'
@@ -493,8 +472,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44964
 - author: Ataman
   changes:
-  - message: The minimum volume for MIDI Input can now be adjusted inside the instrument
-      UI.
+  - message: The minimum volume for MIDI Input can now be adjusted inside the instrument UI.
     type: Add
   id: 9912
   time: '2026-07-28T04:44:13.0000000+00:00'
@@ -505,16 +483,14 @@ Entries:
     type: Add
   - message: Removed Smart Corgis
     type: Remove
-  - message: Clothes wearable by Smart Corgis can now be worn by normal corgis and
-      their variants.
+  - message: Clothes wearable by Smart Corgis can now be worn by normal corgis and their variants.
     type: Tweak
   id: 9913
   time: '2026-07-28T06:17:30.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44930
 - author: TheShuEd
   changes:
-  - message: New T3 “TeleSci” technology added. Allows you to create a portal control
-      console, a stationary teleporter, and coordinate chips.
+  - message: New T3 “TeleSci” technology added. Allows you to create a portal control console, a stationary teleporter, and coordinate chips.
     type: Add
   id: 9914
   time: '2026-07-28T11:55:22.0000000+00:00'
@@ -560,8 +536,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/39096
 - author: august-sun
   changes:
-  - message: Added tactical bola. Does not lose durability when used, slightly slower
-      removal time. Available in sec lockers, SecTech, and secfab.
+  - message: Added tactical bola. Does not lose durability when used, slightly slower removal time. Available in sec lockers, SecTech, and secfab.
     type: Add
   - message: Bolas now require an active and empty hand to remove.
     type: Tweak
@@ -586,8 +561,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/43018
 - author: whatston3
   changes:
-  - message: Holoparasites should no longer be spammed with popups warning them about
-      attacking their host.
+  - message: Holoparasites should no longer be spammed with popups warning them about attacking their host.
     type: Fix
   id: 9923
   time: '2026-07-29T21:03:50.0000000+00:00'
@@ -629,37 +603,32 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45004
 - author: SnappingOpossum
   changes:
-  - message: You can now alloy brass from copper and zinc at high temperatures and
-      break it back down in any centrifuge.
+  - message: You can now alloy brass from copper and zinc at high temperatures and break it back down in any centrifuge.
     type: Add
   - message: You can now solidify reagent brass using frost oil.
     type: Add
-  - message: Brass sheets, clockwork glass sheets, and clockwork glass shards now
-      grind directly into brass instead of copper and zinc.
+  - message: Brass sheets, clockwork glass sheets, and clockwork glass shards now grind directly into brass instead of copper and zinc.
     type: Tweak
   id: 9929
   time: '2026-07-30T06:10:39.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45033
 - author: qrwas
   changes:
-  - message: Toggling ghost visibility now removes the text bubble output above their
-      heads.
+  - message: Toggling ghost visibility now removes the text bubble output above their heads.
     type: Fix
   id: 9930
   time: '2026-07-30T18:55:58.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45044
 - author: ProPeperos
   changes:
-  - message: In Dev - Added Cargo area, a Writing corner and more space in Portal
-      room and tweaked other things
+  - message: In Dev - Added Cargo area, a Writing corner and more space in Portal room and tweaked other things
     type: Add
   id: 9931
   time: '2026-07-30T18:55:58.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44626
 - author: B_Kirill, mirrorcult
   changes:
-  - message: Wall-mounted entities are now only visible from the side of the wall
-      they are attached to.
+  - message: Wall-mounted entities are now only visible from the side of the wall they are attached to.
     type: Tweak
   id: 9932
   time: '2026-07-30T19:55:34.0000000+00:00'
@@ -680,16 +649,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/40815
 - author: AndrewFenriz
   changes:
-  - message: 'Operating certain vehicles now requires free hands: one for the janicart
-      and two for all mechs.'
+  - message: 'Operating certain vehicles now requires free hands: one for the janicart and two for all mechs.'
     type: Tweak
   id: 9935
   time: '2026-07-31T18:05:43.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45045
 - author: Bandirpvp
   changes:
-  - message: Novelty lighter mystery boxes now rarely spawn inside maintenance closets,
-      and also may contain the Spiderclan flippo.
+  - message: Novelty lighter mystery boxes now rarely spawn inside maintenance closets, and also may contain the Spiderclan flippo.
     type: Add
   - message: Shadycigs contraband inventory now contains an NT Flippo.
     type: Tweak
@@ -698,8 +665,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45043
 - author: w3ryfrate
   changes:
-  - message: Conveyor belts can now be anchored and unanchored with a wrench. They
-      will now only be able to rotate when not anchored.
+  - message: Conveyor belts can now be anchored and unanchored with a wrench. They will now only be able to rotate when not anchored.
     type: Tweak
   id: 9937
   time: '2026-08-01T01:14:46.0000000+00:00'
@@ -720,17 +686,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45058
 - author: aada
   changes:
-  - message: Disposals now are destructible again, and they eject their contents when
-      destroyed.
+  - message: Disposals now are destructible again, and they eject their contents when destroyed.
     type: Fix
   id: 9940
   time: '2026-08-01T04:38:05.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45072
 - author: Hitlinemoss
   changes:
-  - message: Station pets, rat kings, revenants, and space dragons no longer have
-      a numeric identifier appended to their names. When "Add colors to character
-      names" is enabled, their names are now also colorized.
+  - message: Station pets, rat kings, revenants, and space dragons no longer have a numeric identifier appended to their names. When "Add colors to character names" is enabled, their names are now also colorized.
     type: Tweak
   id: 9941
   time: '2026-08-01T05:06:12.0000000+00:00'
@@ -739,8 +702,7 @@ Entries:
   changes:
   - message: Fix ghosts changing their transparency when hovering them.
     type: Fix
-  - message: Fix entity shaders not stacking, such as interactionoutline with the
-      water shader.
+  - message: Fix entity shaders not stacking, such as interactionoutline with the water shader.
     type: Fix
   id: 9942
   time: '2026-08-01T07:05:22.0000000+00:00'
@@ -765,16 +727,14 @@ Entries:
     type: Tweak
   - message: Tram drivers can no longer start as antags or become sleeper agents.
     type: Fix
-  - message: Tram drivers now properly start with gloves equipped when they have them
-      selected.
+  - message: Tram drivers now properly start with gloves equipped when they have them selected.
     type: Fix
   id: 9945
   time: '2026-08-01T14:39:24.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45054
 - author: AndrewFenriz
   changes:
-  - message: Vending machine contraband now updates immediately when its manager wire
-      is cut or mended.
+  - message: Vending machine contraband now updates immediately when its manager wire is cut or mended.
     type: Fix
   id: 9946
   time: '2026-08-01T16:01:06.0000000+00:00'
@@ -788,8 +748,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/41186
 - author: Ataman
   changes:
-  - message: Instruments that support percussion can now filter the percussion channel
-      again.
+  - message: Instruments that support percussion can now filter the percussion channel again.
     type: Fix
   id: 9948
   time: '2026-08-01T16:50:07.0000000+00:00'
@@ -810,8 +769,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/41053
 - author: Mehnix
   changes:
-  - message: Added several new artifact triggers themed around interacting with various
-      objects.
+  - message: Added several new artifact triggers themed around interacting with various objects.
     type: Add
   id: 9951
   time: '2026-08-02T22:34:43.0000000+00:00'
@@ -853,8 +811,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45088
 - author: NopeOfAllNopes
   changes:
-  - message: Impact grenades now explode when hitting a wall, making them usable in
-      zero-G.
+  - message: Impact grenades now explode when hitting a wall, making them usable in zero-G.
     type: Fix
   id: 9957
   time: '2026-08-05T07:29:00.0000000+00:00'
@@ -875,8 +832,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44843
 - author: Cabin-keeper
   changes:
-  - message: Added Strawberry Ice, a strong stimulant with withdrawal effects derived
-      from desoxyephedrine.
+  - message: Added Strawberry Ice, a strong stimulant with withdrawal effects derived from desoxyephedrine.
     type: Add
   id: 9960
   time: '2026-08-07T10:17:42.0000000+00:00'
@@ -890,8 +846,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45187
 - author: metalgearsloth
   changes:
-  - message: Jobs are now filled first by minimum amounts required by the map, falling
-      back to same department if roles can't be filled, then by player preference.
+  - message: Jobs are now filled first by minimum amounts required by the map, falling back to same department if roles can't be filled, then by player preference.
     type: Tweak
   id: 9962
   time: '2026-08-08T01:59:09.0000000+00:00'
@@ -928,8 +883,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44977
 - author: Pok27
   changes:
-  - message: Added a black outline to various in-world text to improve readability
-      against the background.
+  - message: Added a black outline to various in-world text to improve readability against the background.
     type: Add
   id: 9967
   time: '2026-08-09T01:18:31.0000000+00:00'
@@ -964,8 +918,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45132
 - author: TiniestShark
   changes:
-  - message: Added a salvagable target to the possible scrap pool. It gives a small
-      amount of wood when scrapped.
+  - message: Added a salvagable target to the possible scrap pool. It gives a small amount of wood when scrapped.
     type: Add
   id: 9972
   time: '2026-08-10T04:25:39.0000000+00:00'
@@ -1007,8 +960,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45261
 - author: Mehnix
   changes:
-  - message: Added several new artifact triggers themed around attacking or shooting
-      things at the artifact.
+  - message: Added several new artifact triggers themed around attacking or shooting things at the artifact.
     type: Add
   id: 9978
   time: '2026-08-11T10:38:03.0000000+00:00'
@@ -1022,8 +974,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44666
 - author: Mehnix
   changes:
-  - message: You can now use a defibrillator on living and critical mobs, as well
-      inanimate objects, walls, airlocks, etc.
+  - message: You can now use a defibrillator on living and critical mobs, as well inanimate objects, walls, airlocks, etc.
     type: Tweak
   - message: Trying to defibrillate something will now create a popup indicating such.
     type: Tweak
@@ -1032,8 +983,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45062
 - author: Mehnix
   changes:
-  - message: Entity Interaction artifact triggers now work properly when there are
-      multiple of them as potential trigger candidates.
+  - message: Entity Interaction artifact triggers now work properly when there are multiple of them as potential trigger candidates.
     type: Fix
   id: 9981
   time: '2026-08-11T19:53:47.0000000+00:00'
@@ -1042,11 +992,9 @@ Entries:
   changes:
   - message: The BreakerFlip game rule no longer targets protected grids.
     type: Fix
-  - message: You can now blacklist components from triggering the BreakerFlip game
-      rule via the YAML file.
+  - message: You can now blacklist components from triggering the BreakerFlip game rule via the YAML file.
     type: Tweak
-  - message: Admins can now see information about each APC turned on/off by the BreakerFlip
-      game rule.
+  - message: Admins can now see information about each APC turned on/off by the BreakerFlip game rule.
     type: Tweak
   id: 9982
   time: '2026-08-11T21:46:26.0000000+00:00'
@@ -1081,28 +1029,22 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45266
 - author: TheGrimbeeper
   changes:
-  - message: Fixed artifact bug where unlocking time was not correctly increased when
-      triggers were applied, in some cases.
+  - message: Fixed artifact bug where unlocking time was not correctly increased when triggers were applied, in some cases.
     type: Fix
   id: 9987
   time: '2026-08-12T08:40:55.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/42721
 - author: AftrLite
   changes:
-  - message: Sprites for walls and tiles have been revamped! Certain wallmounts and
-      floor objects have been updated to work with the new sprites; more will be updated
-      in the future.
+  - message: Sprites for walls and tiles have been revamped! Certain wallmounts and floor objects have been updated to work with the new sprites; more will be updated in the future.
     type: Tweak
-  - message: Lights and other wallmounts have been offset inwards against the wall
-      to align with the new wall visuals.
+  - message: Lights and other wallmounts have been offset inwards against the wall to align with the new wall visuals.
     type: Tweak
   - message: Turnstiles are now energy gates, with the same functionality.
     type: Tweak
-  - message: Renamed "xeno" structures to "exodermis" and "xenoborg" structures to
-      "mechadermis".
+  - message: Renamed "xeno" structures to "exodermis" and "xenoborg" structures to "mechadermis".
     type: Tweak
-  - message: Removed several wall and floor types no longer supported in the new sprite
-      style.
+  - message: Removed several wall and floor types no longer supported in the new sprite style.
     type: Remove
   id: 9988
   time: '2026-08-12T18:00:35.0000000+00:00'
@@ -1122,8 +1064,7 @@ Entries:
     type: Add
   - message: Added the xenoborg extractor which can produce the xenoborg crystal.
     type: Add
-  - message: The recipes to make xenoborg chassis and xenoborg modules now uses xenoborg
-      crystals instead of normal materials.
+  - message: The recipes to make xenoborg chassis and xenoborg modules now uses xenoborg crystals instead of normal materials.
     type: Tweak
   id: 9990
   time: '2026-08-13T01:03:46.0000000+00:00'
@@ -1153,8 +1094,7 @@ Entries:
   changes:
   - message: Plasma Station updated to work with the new sprites.
     type: Tweak
-  - message: Plasma Station has had various minor tweaks to its maints, spawns and
-      HoP.
+  - message: Plasma Station has had various minor tweaks to its maints, spawns and HoP.
     type: Tweak
   id: 9994
   time: '2026-08-13T07:07:45.0000000+00:00'
@@ -1182,8 +1122,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45319
 - author: Samuka
   changes:
-  - message: The xenoborg laser cannon deals slightly less damage but has more shots
-      per full charge
+  - message: The xenoborg laser cannon deals slightly less damage but has more shots per full charge
     type: Tweak
   - message: Added a new sprite for the xenoborg laser cannon
     type: Add
@@ -1194,27 +1133,23 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45168
 - author: Hitlinemoss
   changes:
-  - message: Monkeys & kobolds now have a neck slot whitelisted for medals, pins,
-      scarves, ties, whistles, & harmonicas.
+  - message: Monkeys & kobolds now have a neck slot whitelisted for medals, pins, scarves, ties, whistles, & harmonicas.
     type: Add
   id: 9999
   time: '2026-08-14T00:21:14.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/42497
 - author: TiniestShark
   changes:
-  - message: Changed hardsuit helmet lights and visors to be on their own unshaded
-      layer.
+  - message: Changed hardsuit helmet lights and visors to be on their own unshaded layer.
     type: Tweak
-  - message: Hardhats, pumpkin hats, and fire helmets have re-drawn and separated
-      out lighting effects.
+  - message: Hardhats, pumpkin hats, and fire helmets have re-drawn and separated out lighting effects.
     type: Tweak
   id: 10000
   time: '2026-08-14T05:54:47.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45101
 - author: SlamBamActionman
   changes:
-  - message: Handcuffing now only applies a faster cuff timer when the target is stamina
-      crit, asleep or crit/dead, instead of for every stun.
+  - message: Handcuffing now only applies a faster cuff timer when the target is stamina crit, asleep or crit/dead, instead of for every stun.
     type: Fix
   id: 10001
   time: '2026-08-14T11:48:46.0000000+00:00'
@@ -1228,8 +1163,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45352
 - author: whatston3
   changes:
-  - message: APCs now display when they have been overloaded, or when the breaker
-      is manually disabled.
+  - message: APCs now display when they have been overloaded, or when the breaker is manually disabled.
     type: Add
   id: 10003
   time: '2026-08-14T15:33:51.0000000+00:00'
@@ -1243,11 +1177,9 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/41899
 - author: AndrewFenriz
   changes:
-  - message: Mechs can no longer be entered if they break while someone is entering
-      them.
+  - message: Mechs can no longer be entered if they break while someone is entering them.
     type: Fix
-  - message: Mech pilot removal alerts are no longer shown when the removal attempt
-      fails to start.
+  - message: Mech pilot removal alerts are no longer shown when the removal attempt fails to start.
     type: Fix
   id: 10005
   time: '2026-08-15T00:44:39.0000000+00:00'
@@ -1324,32 +1256,25 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45193
 - author: beck-thompson
   changes:
-  - message: Both Exception and Runtime now meow at regular intervals if an error
-      occurs on the server.
+  - message: Both Exception and Runtime now meow at regular intervals if an error occurs on the server.
     type: Add
   id: 10016
   time: '2026-08-16T09:22:02.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/39734
 - author: SlamBamActionman
   changes:
-  - message: Melee weapons failing to deal damage to an object now displays a pop-up
-      after a few hits.
+  - message: Melee weapons failing to deal damage to an object now displays a pop-up after a few hits.
     type: Add
   id: 10017
   time: '2026-08-16T09:28:29.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/43605
 - author: aada
   changes:
-  - message: The health of all structures (walls, machines, furniture, etc.) have
-      been rebalanced. Generally, doors are now weaker than walls and many structures
-      are more vulnerable than they were previously.
+  - message: The health of all structures (walls, machines, furniture, etc.) have been rebalanced. Generally, doors are now weaker than walls and many structures are more vulnerable than they were previously.
     type: Tweak
-  - message: The resistances of all structures have been changed to match their material
-      composition. Generally metal is now weak to Burn while resisting Brute, and
-      glass the opposite.
+  - message: The resistances of all structures have been changed to match their material composition. Generally metal is now weak to Burn while resisting Brute, and glass the opposite.
     type: Tweak
-  - message: Uranium windows are now as durable as regular windows. They remain strong
-      against delta pressure and radiation.
+  - message: Uranium windows are now as durable as regular windows. They remain strong against delta pressure and radiation.
     type: Tweak
   - message: Secure windoors have been removed for being an oxymoron.
     type: Remove
@@ -1374,8 +1299,7 @@ Entries:
   changes:
   - message: Masks can now be pulled up and down by others!
     type: Add
-  - message: Fixed Bandanas and other foldable masks inability to be toggled after
-      being folded once.
+  - message: Fixed Bandanas and other foldable masks inability to be toggled after being folded once.
     type: Fix
   id: 10021
   time: '2026-08-17T00:57:17.0000000+00:00'
@@ -1396,28 +1320,23 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45410
 - author: UpAndLeaves
   changes:
-  - message: Passive health regeneration now pauses for five seconds after taking
-      damage.
+  - message: Passive health regeneration now pauses for five seconds after taking damage.
     type: Tweak
   id: 10024
   time: '2026-08-17T12:54:19.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45394
 - author: aada
   changes:
-  - message: The construction materials of several structures have been updated to
-      match their damage resistances. Most notably secure lockers, secure crates,
-      and firelocks now use plasteel.
+  - message: The construction materials of several structures have been updated to match their damage resistances. Most notably secure lockers, secure crates, and firelocks now use plasteel.
     type: Tweak
-  - message: Some cargo orders containing secure crates have had their price increased
-      by 100-200.
+  - message: Some cargo orders containing secure crates have had their price increased by 100-200.
     type: Tweak
   id: 10025
   time: '2026-08-17T20:55:50.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45417
 - author: w3ryfrate
   changes:
-  - message: New sound cue and notification dispatched to the chat when a player receives
-      an administration note.
+  - message: New sound cue and notification dispatched to the chat when a player receives an administration note.
     type: Add
   - message: New button in the escape button that opens the admin remarks panel.
     type: Add
@@ -1435,19 +1354,16 @@ Entries:
   changes:
   - message: Light Replacers are now predicted!
     type: Tweak
-  - message: Light Replacers now have a radial menu that lets you select with what
-      lights to replace with!
+  - message: Light Replacers now have a radial menu that lets you select with what lights to replace with!
     type: Tweak
-  - message: Said light Replacers also have a radial menu button to let you eject
-      lights!
+  - message: Said light Replacers also have a radial menu button to let you eject lights!
     type: Tweak
   id: 10028
   time: '2026-08-18T10:36:31.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/40636
 - author: Wintoli
   changes:
-  - message: Fixed slicing tools so that they increase rather than decrease butcher
-      speed depending on the tool.
+  - message: Fixed slicing tools so that they increase rather than decrease butcher speed depending on the tool.
     type: Fix
   id: 10029
   time: '2026-08-18T12:54:43.0000000+00:00'
@@ -1487,8 +1403,7 @@ Entries:
   changes:
   - message: Engineer Xenoborgs now have their own unique modules.
     type: Add
-  - message: Added Tile gun module (Made by Samuka) to the Engineer Xenoborg starting
-      modules.
+  - message: Added Tile gun module (Made by Samuka) to the Engineer Xenoborg starting modules.
     type: Add
   id: 10033
   time: '2026-08-19T12:01:19.0000000+00:00'
@@ -1497,37 +1412,27 @@ Entries:
   changes:
   - message: Specific Xenoborg modules are now mutually exclusive with one-another.
     type: Fix
-  - message: Engi Xenoborg deflector module that creates a strong forcefield that
-      blocks pathways and bullets. By August Sun.
+  - message: Engi Xenoborg deflector module that creates a strong forcefield that blocks pathways and bullets. By August Sun.
     type: Add
   - message: Engi Xenoborg tile gun module that shoots high velocity tiles. By Samuka.
     type: Add
-  - message: Engi Xenoborg zap module that gives defensive shocks to anyone who comes
-      in contact. By Samuka.
+  - message: Engi Xenoborg zap module that gives defensive shocks to anyone who comes in contact. By Samuka.
     type: Add
-  - message: Engi Xenoborg oil gun module that shoots slippery and flammable oil vials.
-      By Samuka.
+  - message: Engi Xenoborg oil gun module that shoots slippery and flammable oil vials. By Samuka.
     type: Add
-  - message: Engi Xenoborg nanite gun module that heals friends and poisons foes.
-      By Thug.
+  - message: Engi Xenoborg nanite gun module that heals friends and poisons foes. By Thug.
     type: Add
-  - message: Heavy Xenoborg fire laser gun module that shoots 3 flaming beams. By
-      August Sun.
+  - message: Heavy Xenoborg fire laser gun module that shoots 3 flaming beams. By August Sun.
     type: Add
-  - message: Heavy Xenoborg guided missile launcher module that shoots a tracking
-      rocket. By Samuka.
+  - message: Heavy Xenoborg guided missile launcher module that shoots a tracking rocket. By Samuka.
     type: Add
-  - message: Heavy Xenoborg rocket launcher module that shoots destructive rockets.
-      By Beck.
+  - message: Heavy Xenoborg rocket launcher module that shoots destructive rockets. By Beck.
     type: Add
-  - message: Heavy Xenoborg radiation module that passively irradiates nearby entities.
-      By August Sun.
+  - message: Heavy Xenoborg radiation module that passively irradiates nearby entities. By August Sun.
     type: Add
-  - message: Scout Xenoborg jump module that allows you to jump long distances. By
-      August Sun.
+  - message: Scout Xenoborg jump module that allows you to jump long distances. By August Sun.
     type: Add
-  - message: Scout Xenoborg bio knife module that allows you to deal poison damage
-      to entities with specific metabolizers. By Beck.
+  - message: Scout Xenoborg bio knife module that allows you to deal poison damage to entities with specific metabolizers. By Beck.
     type: Add
   id: 10034
   time: '2026-08-19T16:13:22.0000000+00:00'
@@ -1567,12 +1472,9 @@ Entries:
   id: 10039
   time: '2026-08-20T12:52:58.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45493
-- author: Kickguy223, ScarKy0, Pok24, Slarticodefast, SlamBamActionMan, Ketufaispikinut,
-    Velken, Chillyconmor, Alexalexmax, Princess Cheeseballs, TriviaSolari, Centronias,
-    TiniestShark
+- author: Kickguy223, ScarKy0, Pok24, Slarticodefast, SlamBamActionMan, Ketufaispikinut, Velken, Chillyconmor, Alexalexmax, Princess Cheeseballs, TriviaSolari, Centronias, TiniestShark
   changes:
-  - message: Added the Changeling, a stealth oriented antagonist who devours crewmembers
-      and assumes their appearance. Read more about it in the guidebook!
+  - message: Added the Changeling, a stealth oriented antagonist who devours crewmembers and assumes their appearance. Read more about it in the guidebook!
     type: Add
   id: 10040
   time: '2026-08-20T13:16:41.0000000+00:00'
@@ -1586,9 +1488,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45507
 - author: beck-thompson
   changes:
-  - message: Xenoborg rockets have been nerfed in damage / explosive power across
-      the board. The launchers reload rate has gone from 12s -> 17s, its maximum spread
-      has gone from 60deg -> 50deg, its cost has gone from 3 crystals -> 4 crystals.
+  - message: Xenoborg rockets have been nerfed in damage / explosive power across the board. The launchers reload rate has gone from 12s -> 17s, its maximum spread has gone from 60deg -> 50deg, its cost has gone from 3 crystals -> 4 crystals.
     type: Fix
   id: 10042
   time: '2026-08-21T18:58:12.0000000+00:00'
@@ -1602,8 +1502,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45538
 - author: metalgearsloth
   changes:
-  - message: Added an options menu button to control max FPS (though you should really
-      use vsync!)
+  - message: Added an options menu button to control max FPS (though you should really use vsync!)
     type: Add
   id: 10044
   time: '2026-08-22T07:36:39.0000000+00:00'
@@ -1617,24 +1516,21 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45108
 - author: Mixelz
   changes:
-  - message: Plasma Station has been updated using the align command, and wallmounts
-      moved.
+  - message: Plasma Station has been updated using the align command, and wallmounts moved.
     type: Fix
   id: 10046
   time: '2026-08-22T23:10:27.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45565
 - author: Mixelz
   changes:
-  - message: Saltern Station has been updated using the align command, and wallmounts
-      moved
+  - message: Saltern Station has been updated using the align command, and wallmounts moved
     type: Fix
   id: 10047
   time: '2026-08-23T03:46:55.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45578
 - author: SlamBamActionman
   changes:
-  - message: Bagel station has been updated using the align command, and wallmounts
-      moved.
+  - message: Bagel station has been updated using the align command, and wallmounts moved.
     type: Fix
   id: 10048
   time: '2026-08-23T04:10:01.0000000+00:00'
@@ -1655,8 +1551,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45556
 - author: SlamBamActionman
   changes:
-  - message: Tram2 has been updated to work with the respritening, with wallmounts
-      moved.
+  - message: Tram2 has been updated to work with the respritening, with wallmounts moved.
     type: Fix
   id: 10051
   time: '2026-08-23T04:10:33.0000000+00:00'
@@ -1693,36 +1588,30 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45693
 - author: Errant
   changes:
-  - message: The AI camera's static overlay has been switched to it's accessible alternative
-      by default, pending evaluation of the static effect visuals. It can be changed
-      back under Accessibility settings.
+  - message: The AI camera's static overlay has been switched to it's accessible alternative by default, pending evaluation of the static effect visuals. It can be changed back under Accessibility settings.
     type: Tweak
   id: 10056
   time: '2026-08-28T15:41:33.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45673
 - author: ScarKy0
   changes:
-  - message: On-Station antagonists (Traitor, Ling, Sleeper, etc) can no longer roll
-      Off-Station antagonists (Nukie, Ninja, Clone, etc) as objective targets.
+  - message: On-Station antagonists (Traitor, Ling, Sleeper, etc) can no longer roll Off-Station antagonists (Nukie, Ninja, Clone, etc) as objective targets.
     type: Tweak
-  - message: Changelings can no longer have the same target for their "Kill" and "Escape
-      As" objectives.
+  - message: Changelings can no longer have the same target for their "Kill" and "Escape As" objectives.
     type: Tweak
   id: 10057
   time: '2026-08-31T09:34:33.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45692
 - author: SlothBasket
   changes:
-  - message: Fixed incorrect temperature tolerances on several plants introduced by
-      the botany refactor.
+  - message: Fixed incorrect temperature tolerances on several plants introduced by the botany refactor.
     type: Fix
   id: 10058
   time: '2026-09-02T11:40:02.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45801
 - author: ahandleman
   changes:
-  - message: Tweaked botany random chem tables to weigh more towards raw elements
-      and precursors.
+  - message: Tweaked botany random chem tables to weigh more towards raw elements and precursors.
     type: Tweak
   - message: Bartender drinks from botany random chem table
     type: Remove
@@ -1740,50 +1629,42 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45541
 - author: chromiumboy
   changes:
-  - message: All standard atmospheric devices (pumps, valves, mixers, filters, etc),
-      with the exception of radiators, can now be built directly on any available
-      pipe layer.
+  - message: All standard atmospheric devices (pumps, valves, mixers, filters, etc), with the exception of radiators, can now be built directly on any available pipe layer.
     type: Add
   id: 10061
   time: '2026-08-23T03:16:27.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44507
 - author: SlamBamActionman
   changes:
-  - message: Nukieplanet has been updated to work with the respritening, with wallmounts
-      moved.
+  - message: Nukieplanet has been updated to work with the respritening, with wallmounts moved.
     type: Fix
   id: 10062
   time: '2026-08-23T04:23:04.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45569
 - author: Arimah
   changes:
-  - message: Server and Client no longer desynchronised when using signals to change
-      an emitter bolt type.
+  - message: Server and Client no longer desynchronised when using signals to change an emitter bolt type.
     type: Fix
   id: 10063
   time: '2026-08-24T10:18:38.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45607
 - author: SlamBamActionman
   changes:
-  - message: Projectile grenades (stingers, shrapnel, incendiary) no longer penetrate
-      solid objects and travel the correct distance again.
+  - message: Projectile grenades (stingers, shrapnel, incendiary) no longer penetrate solid objects and travel the correct distance again.
     type: Fix
   id: 10064
   time: '2026-08-24T14:11:46.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/41949
 - author: eoin, whatston3
   changes:
-  - message: Magboots can no longer leave an alert in your HUD when unequipped, or
-      add an alert when toggled in your hand.
+  - message: Magboots can no longer leave an alert in your HUD when unequipped, or add an alert when toggled in your hand.
     type: Fix
   id: 10065
   time: '2026-08-24T15:41:40.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45574
 - author: Errant
   changes:
-  - message: High security doors are now more consistent with regular airlocks in
-      some obscure behaviors, such as radiation blocking, or zapping people when they
-      Use an electrified door (as opposed to bumping into it).
+  - message: High security doors are now more consistent with regular airlocks in some obscure behaviors, such as radiation blocking, or zapping people when they Use an electrified door (as opposed to bumping into it).
     type: Fix
   id: 10066
   time: '2026-08-24T18:17:36.0000000+00:00'
@@ -1841,8 +1722,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45719
 - author: TriviaSolari
   changes:
-  - message: Living tissue spilled when a changeling devours someone now contains
-      the DNA of the changeling at the time of devouring
+  - message: Living tissue spilled when a changeling devours someone now contains the DNA of the changeling at the time of devouring
     type: Tweak
   id: 10074
   time: '2026-08-29T11:25:40.0000000+00:00'
@@ -1874,30 +1754,25 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45681
 - author: jessicamaybe
   changes:
-  - message: The access gained popup will no longer show for other players when using
-      an Agent ID
+  - message: The access gained popup will no longer show for other players when using an Agent ID
     type: Fix
   id: 10078
   time: '2026-09-02T04:09:25.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45800
 - author: Cabin-keeper
   changes:
-  - message: Added Frag and blast grenades into traitor and nukeops uplink for 3 telecrystals
-      each.
+  - message: Added Frag and blast grenades into traitor and nukeops uplink for 3 telecrystals each.
     type: Add
-  - message: Buffed both blast and frag grenade damage. Blast for structures, and
-      Frag as anti-personnel.
+  - message: Buffed both blast and frag grenade damage. Blast for structures, and Frag as anti-personnel.
     type: Tweak
-  - message: Reduced the number of blast grenades in the 25TC clake bundle to 3 (from
-      4) and increased the number of frag grenades to 5 (from 4).
+  - message: Reduced the number of blast grenades in the 25TC clake bundle to 3 (from 4) and increased the number of frag grenades to 5 (from 4).
     type: Tweak
   id: 10079
   time: '2026-09-02T04:16:27.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45748
 - author: SlamBamActionman
   changes:
-  - message: Grenades for grenade launchers are now called "grenade rounds" and have
-      received descriptions.
+  - message: Grenades for grenade launchers are now called "grenade rounds" and have received descriptions.
     type: Fix
   id: 10080
   time: '2026-09-02T04:28:47.0000000+00:00'
@@ -1920,15 +1795,13 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45400
 - author: SlothBasket
   changes:
-  - message: Fixed Cryoxadone no longer properly de-aging plants and restored plants
-      reverting into seeds when de-aged below zero.
+  - message: Fixed Cryoxadone no longer properly de-aging plants and restored plants reverting into seeds when de-aged below zero.
     type: Fix
   - message: Fixed Seedless plants still producing seeds in the Seed Extractor.
     type: Fix
   - message: Fixed Production being incorrectly forced to match or exceed Maturation.
     type: Fix
-  - message: Fixed several plants having incorrect temperature tolerances after their
-      old heat values were converted.
+  - message: Fixed several plants having incorrect temperature tolerances after their old heat values were converted.
     type: Fix
   - message: Fixed trays now consuming reagents without a plant.
     type: Fix
@@ -1937,8 +1810,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45752
 - author: ScarKy0
   changes:
-  - message: Changelings can now purchase the Fake Armblade sting! It causes the target
-      to grow a weaker armblade after a long delay.
+  - message: Changelings can now purchase the Fake Armblade sting! It causes the target to grow a weaker armblade after a long delay.
     type: Add
   id: 10084
   time: '2026-09-03T20:12:14.0000000+00:00'
@@ -1959,25 +1831,21 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/39434
 - author: ProPeperos
   changes:
-  - message: The default fluorescent lights have been reduced in brightness back to
-      previous levels.
+  - message: The default fluorescent lights have been reduced in brightness back to previous levels.
     type: Tweak
   id: 10087
   time: '2026-09-03T23:49:45.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45528
 - author: whatston3
   changes:
-  - message: Purchased pAI abilities remain on the device after ghosting or rebooting
-      it.
+  - message: Purchased pAI abilities remain on the device after ghosting or rebooting it.
     type: Fix
   id: 10088
   time: '2026-09-04T01:23:57.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45831
 - author: Hitlinemoss
   changes:
-  - message: '"Civilian" and "Service" are now separate departments (rather then being
-      used interchangeably). Passengers and Visitors are Civilians, while all other
-      existing Service roles remain part of Service.'
+  - message: '"Civilian" and "Service" are now separate departments (rather then being used interchangeably). Passengers and Visitors are Civilians, while all other existing Service roles remain part of Service.'
     type: Tweak
   id: 10089
   time: '2026-09-04T01:47:26.0000000+00:00'
@@ -1991,8 +1859,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45833
 - author: jckspjf
   changes:
-  - message: Teleporter chips properly eject from the teleporters control console
-      when deconstructed.
+  - message: Teleporter chips properly eject from the teleporters control console when deconstructed.
     type: Fix
   id: 10091
   time: '2026-09-04T14:00:52.0000000+00:00'
@@ -2001,8 +1868,7 @@ Entries:
   changes:
   - message: Disablers no longer stun the victim, and instead apply a short slowdown.
     type: Tweak
-  - message: Stun batons now take slightly more hits to stun, but have a slightly
-      faster attack rate.
+  - message: Stun batons now take slightly more hits to stun, but have a slightly faster attack rate.
     type: Tweak
   id: 10092
   time: '2026-09-04T16:05:27.0000000+00:00'
@@ -2047,8 +1913,7 @@ Entries:
   changes:
   - message: Zombies can now appear 45 minutes into the round
     type: Tweak
-  - message: When zombies reach their infected goal, the shuttle timer is shortened
-      to 5 minutes.
+  - message: When zombies reach their infected goal, the shuttle timer is shortened to 5 minutes.
     type: Add
   id: 10097
   time: '2026-09-05T03:21:04.0000000+00:00'
@@ -2076,16 +1941,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/39935
 - author: august-sun
   changes:
-  - message: Cargo is now able to order a crate of Kardashev-Mosin rifles. Three Mosins,
-      sixty rounds, at a cost of 3500 spesos.
+  - message: Cargo is now able to order a crate of Kardashev-Mosin rifles. Three Mosins, sixty rounds, at a cost of 3500 spesos.
     type: Add
   id: 10101
   time: '2026-09-05T14:36:59.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45763
 - author: 4RH1T3CT0R7
   changes:
-  - message: The defibrillator no longer complains about an inanimate object when
-      reviving a patient lying on a bed.
+  - message: The defibrillator no longer complains about an inanimate object when reviving a patient lying on a bed.
     type: Fix
   id: 10102
   time: '2026-09-05T17:07:59.0000000+00:00'
@@ -2108,16 +1971,14 @@ Entries:
   changes:
   - message: Security bolas no longer spawn in Security lockers.
     type: Remove
-  - message: Bolas can now be removed as long as any hand is empty, not necessarily
-      just the active hand. This also allows switching hands while removing the bola.
+  - message: Bolas can now be removed as long as any hand is empty, not necessarily just the active hand. This also allows switching hands while removing the bola.
     type: Tweak
   id: 10105
   time: '2026-09-05T23:21:09.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45869
 - author: Princess-Cheeseballs
   changes:
-  - message: Energy crossbow now deals its effects over time, is larger, and takes
-      charges to refill its ammo.
+  - message: Energy crossbow now deals its effects over time, is larger, and takes charges to refill its ammo.
     type: Tweak
   id: 10106
   time: '2026-09-06T00:00:14.0000000+00:00'
@@ -2161,8 +2022,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45904
 - author: Mixelz
   changes:
-  - message: Various small fixes have been made to Plasma Station, such as adding
-      previously missing fire alarms.
+  - message: Various small fixes have been made to Plasma Station, such as adding previously missing fire alarms.
     type: Fix
   id: 10112
   time: '2026-09-08T02:12:18.0000000+00:00'
@@ -2199,8 +2059,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45921
 - author: papiepie
   changes:
-  - message: Nyctalon effectiveness per unit increased, is now drinkable (without
-      flashing)
+  - message: Nyctalon effectiveness per unit increased, is now drinkable (without flashing)
     type: Tweak
   id: 10117
   time: '2026-09-09T21:28:48.0000000+00:00'
@@ -2223,8 +2082,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45740
 - author: ScarKy0
   changes:
-  - message: Changeling store received a small balance tweak. Armblade and Flesh Clothing
-      are now cheaper, but you get less DNA to start with.
+  - message: Changeling store received a small balance tweak. Armblade and Flesh Clothing are now cheaper, but you get less DNA to start with.
     type: Tweak
   - message: Headslugs can now very slowly pull entities.
     type: Add
@@ -2239,8 +2097,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45967
 - author: riccardi48
   changes:
-  - message: Telepads can now be linked to multiple consoles and will service orders
-      from any of them.
+  - message: Telepads can now be linked to multiple consoles and will service orders from any of them.
     type: Tweak
   id: 10121
   time: '2026-09-11T14:25:42.0000000+00:00'
@@ -2251,8 +2108,7 @@ Entries:
     type: Fix
   - message: Maps now have a Cargo telepad, to test the how the round flows with it.
     type: Add
-  - message: Exo's Science layout has been reworked, as well as other small changes
-      and fixes across the map.
+  - message: Exo's Science layout has been reworked, as well as other small changes and fixes across the map.
     type: Tweak
   id: 10122
   time: '2026-09-11T18:06:34.0000000+00:00'
@@ -2310,9 +2166,7 @@ Entries:
   changes:
   - message: Shields now can block less damage overall.
     type: Tweak
-  - message: Shields have been split into size categories with larger shields giving
-      a slowdown in exchange for better resistances, and smaller shields being weaker
-      but incurring no slowdown.
+  - message: Shields have been split into size categories with larger shields giving a slowdown in exchange for better resistances, and smaller shields being weaker but incurring no slowdown.
     type: Tweak
   id: 10130
   time: '2026-09-12T22:44:36.0000000+00:00'
@@ -2351,37 +2205,32 @@ Entries:
   changes:
   - message: Advanced Riot Control research has been moved from T1 Arsenal to T2 Arsenal.
     type: Tweak
-  - message: The disabler SMG is now available in the T1 Arsenal research Nonlethal
-      Ammunition.
+  - message: The disabler SMG is now available in the T1 Arsenal research Nonlethal Ammunition.
     type: Tweak
   - message: The truncheon is now a 2x3 item.
     type: Tweak
-  - message: Some ERT personnel have slightly different loadouts to accomodate new
-      item sizes.
+  - message: Some ERT personnel have slightly different loadouts to accomodate new item sizes.
     type: Tweak
   id: 10135
   time: '2026-09-16T16:04:01.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45348
 - author: korczoczek
   changes:
-  - message: Speaking as a species with a full message replacement accent (e.g. Cats,
-      Slimes, Scurrets) will now mirror the ending punctuation of your message
+  - message: Speaking as a species with a full message replacement accent (e.g. Cats, Slimes, Scurrets) will now mirror the ending punctuation of your message
     type: Tweak
   id: 10136
   time: '2026-09-18T22:49:27.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45815
 - author: august-sun
   changes:
-  - message: Commonly-available pistols, SMGs and rifles now lose accuracy with sustained
-      fire. Ceasing fire resets this accuracy.
+  - message: Commonly-available pistols, SMGs and rifles now lose accuracy with sustained fire. Ceasing fire resets this accuracy.
     type: Tweak
   id: 10137
   time: '2026-09-18T22:59:14.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/42891
 - author: jckspjf
   changes:
-  - message: Dragons and Behonkers can now be gibbed after (instead of previously
-      before) death.
+  - message: Dragons and Behonkers can now be gibbed after (instead of previously before) death.
     type: Fix
   - message: Dragon can no longer be ashed.
     type: Tweak
@@ -2390,8 +2239,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45656
 - author: whatston3
   changes:
-  - message: Pipe bombs and other unexaminable timers do not show their fuse time
-      when picked up.
+  - message: Pipe bombs and other unexaminable timers do not show their fuse time when picked up.
     type: Fix
   id: 10139
   time: '2026-09-19T02:18:03.0000000+00:00'
@@ -2433,8 +2281,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45818
 - author: qwerltaz
   changes:
-  - message: Ghosts now have typing indicators. You now know when your fellow ghosts
-      are typing.
+  - message: Ghosts now have typing indicators. You now know when your fellow ghosts are typing.
     type: Add
   id: 10145
   time: '2026-09-19T11:59:04.0000000+00:00'
@@ -2462,27 +2309,23 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46083
 - author: AndrewFenriz
   changes:
-  - message: Entry selection buttons in atmosphere consoles, the holopad Answer button,
-      and the network configurator Done button now correctly appear green.
+  - message: Entry selection buttons in atmosphere consoles, the holopad Answer button, and the network configurator Done button now correctly appear green.
     type: Fix
   id: 10149
   time: '2026-09-19T18:23:14.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45889
 - author: Centronias
   changes:
-  - message: Parcel wrap can no longer be used to wrap anchored items like atmos pipes
-      while they are still anchored.
+  - message: Parcel wrap can no longer be used to wrap anchored items like atmos pipes while they are still anchored.
     type: Fix
-  - message: Parcel wrapping an item which requires two hands to pick up will now
-      cause the resulting parcel to also require two hands to pick up.
+  - message: Parcel wrapping an item which requires two hands to pick up will now cause the resulting parcel to also require two hands to pick up.
     type: Tweak
   id: 10150
   time: '2026-09-19T20:10:30.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/43956
 - author: Mehnix
   changes:
-  - message: Energy gates make a swoosh sound rather than a clicking sound when walked
-      through. How futuristic.
+  - message: Energy gates make a swoosh sound rather than a clicking sound when walked through. How futuristic.
     type: Add
   id: 10151
   time: '2026-09-19T21:08:18.0000000+00:00'
@@ -2496,8 +2339,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45880
 - author: whatston3
   changes:
-  - message: The construction menu entries for dockable airlocks can now be found
-      at "docking airlock" and "docking glass airlock".
+  - message: The construction menu entries for dockable airlocks can now be found at "docking airlock" and "docking glass airlock".
     type: Tweak
   id: 10153
   time: '2026-09-19T21:17:06.0000000+00:00'
@@ -2511,7 +2353,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46014
 - author: qwerltaz
   changes:
-  - message: Dragon rifts now sometimes spawn sharkminnows loyal to the dragon 🐟⚠️
+  - message: "Dragon rifts now sometimes spawn sharkminnows loyal to the dragon \U0001F41F⚠️"
     type: Add
   id: 10155
   time: '2026-09-21T12:46:20.0000000+00:00'
@@ -2525,8 +2367,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45742
 - author: whatston3
   changes:
-  - message: Ninjas, xenoborgs, stealth boxes and artifacts no longer have an interaction
-      outline when stealthy.
+  - message: Ninjas, xenoborgs, stealth boxes and artifacts no longer have an interaction outline when stealthy.
     type: Fix
   id: 10157
   time: '2026-09-21T13:24:58.0000000+00:00'
@@ -2537,8 +2378,7 @@ Entries:
     type: Tweak
   - message: The syndicate soap's value has decreased to $400.
     type: Tweak
-  - message: The random instrument collection now only has one special instrument
-      (e.g. gunpet).
+  - message: The random instrument collection now only has one special instrument (e.g. gunpet).
     type: Tweak
   id: 10158
   time: '2026-09-21T13:50:21.0000000+00:00'
@@ -2561,8 +2401,7 @@ Entries:
   changes:
   - message: Changeling stings now have shorter cooldowns all across the board.
     type: Tweak
-  - message: Various stings have been changed. Lethal sting does a bit more damage
-      and Blind sting causes minor eye damage.
+  - message: Various stings have been changed. Lethal sting does a bit more damage and Blind sting causes minor eye damage.
     type: Tweak
   - message: Changelings can no longer purchase the hallucinogenic sting.
     type: Remove
@@ -2599,8 +2438,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45861
 - author: Hitlinemoss
   changes:
-  - message: Some pages in the guidebook have been moved around for organizational
-      purposes.
+  - message: Some pages in the guidebook have been moved around for organizational purposes.
     type: Tweak
   id: 10166
   time: '2026-09-22T14:31:54.0000000+00:00'
@@ -2614,32 +2452,28 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44249
 - author: Hitlinemoss
   changes:
-  - message: The EVA kit cargo order now requires Head of Personnel access, rather
-      than Command access.
+  - message: The EVA kit cargo order now requires Head of Personnel access, rather than Command access.
     type: Tweak
   id: 10168
   time: '2026-09-22T14:43:01.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45219
 - author: Hitlinemoss
   changes:
-  - message: Tram Driver, as well as certain admin-spawned roles, now have automatic
-      chat highlights.
+  - message: Tram Driver, as well as certain admin-spawned roles, now have automatic chat highlights.
     type: Fix
   id: 10169
   time: '2026-09-22T15:01:36.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45527
 - author: Hitlinemoss
   changes:
-  - message: Ninjas' headsets and lighters are now highly illegal contraband, like
-      other ninja equipment.
+  - message: Ninjas' headsets and lighters are now highly illegal contraband, like other ninja equipment.
     type: Tweak
   id: 10170
   time: '2026-09-22T15:05:56.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/41180
 - author: AgentSmithRadio
   changes:
-  - message: Added salt and pepper containers, which are now available from the ChefVend
-      Vendor, Kitchen Supplies Crate and Getmore Bakemore Crate.
+  - message: Added salt and pepper containers, which are now available from the ChefVend Vendor, Kitchen Supplies Crate and Getmore Bakemore Crate.
     type: Add
   id: 10171
   time: '2026-09-22T22:00:33.0000000+00:00'
@@ -2653,8 +2487,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44989
 - author: ScarKy0
   changes:
-  - message: Regenerative Stasis now goes on cooldown when it is cancelled (like when
-      revived by a defib).
+  - message: Regenerative Stasis now goes on cooldown when it is cancelled (like when revived by a defib).
     type: Tweak
   - message: Headslugs now instantly enter stasis after taking over a corpse.
     type: Fix
@@ -2686,26 +2519,22 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44940
 - author: shaddap1, AndrewFenriz
   changes:
-  - message: 'Four new spider variants that can appear during spider infestations:
-      Hunter, Guard, Midwife, and Nurse.'
+  - message: 'Four new spider variants that can appear during spider infestations: Hunter, Guard, Midwife, and Nurse.'
     type: Add
-  - message: Spider variants now have different venom capacities, regeneration rates,
-      and injection amounts.
+  - message: Spider variants now have different venom capacities, regeneration rates, and injection amounts.
     type: Tweak
   - message: Mechanotoxin damage reduced from 1.6 to 0.6
     type: Tweak
   - message: Mechanotoxin now thickens blood and reduces bleeding
     type: Tweak
-  - message: Spider Clowns now inject Laughter instead of Mechanotoxin, causing victims
-      to giggle uncontrollably.
+  - message: Spider Clowns now inject Laughter instead of Mechanotoxin, causing victims to giggle uncontrollably.
     type: Tweak
   id: 10177
   time: '2026-09-24T01:12:35.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46156
 - author: ScarKy0
   changes:
-  - message: Changelings can now buy the Fleshtomb, allowing them to preserve a corpse
-      in a weak cocoon that slowly siphons the DNA of the victim.
+  - message: Changelings can now buy the Fleshtomb, allowing them to preserve a corpse in a weak cocoon that slowly siphons the DNA of the victim.
     type: Add
   id: 10178
   time: '2026-09-24T12:49:32.0000000+00:00'
@@ -2728,16 +2557,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46160
 - author: SlamBamActionman
   changes:
-  - message: Whitelisted players are now able to see which players are new to the
-      game (<90 minutes playtime).
+  - message: Whitelisted players are now able to see which players are new to the game (<90 minutes playtime).
     type: Add
   id: 10181
   time: '2026-09-24T15:57:29.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/44709
 - author: Hitlinemoss
   changes:
-  - message: Tourist shoes and wizard shoes have been renamed to "black sandals" and
-      "brown sandals".
+  - message: Tourist shoes and wizard shoes have been renamed to "black sandals" and "brown sandals".
     type: Tweak
   - message: Chaplain can now select sandals as a shoes option in the Loadout menu.
     type: Add
@@ -2746,32 +2573,28 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46163
 - author: jckspjf
   changes:
-  - message: Shotgun, fireaxe, and fire extinguisher cabinets can now be constructed
-      and deconstructed.
+  - message: Shotgun, fireaxe, and fire extinguisher cabinets can now be constructed and deconstructed.
     type: Add
   id: 10183
   time: '2026-09-24T16:08:02.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46056
 - author: Hitlinemoss
   changes:
-  - message: EVA airlocks and crates now use Command+External access, rather than
-      Head of Personnel access.
+  - message: EVA airlocks and crates now use Command+External access, rather than Head of Personnel access.
     type: Tweak
   id: 10184
   time: '2026-09-24T18:53:07.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46166
 - author: jckspjf
   changes:
-  - message: Nuclear Operatives now spawn with Blood-Red Magboots instead of Combat
-      Boots.
+  - message: Nuclear Operatives now spawn with Blood-Red Magboots instead of Combat Boots.
     type: Tweak
   id: 10185
   time: '2026-09-25T02:50:39.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46170
 - author: ahandleman
   changes:
-  - message: Frank's Funky Fertilizer in the NutriVend, a new way to make freaky kitchen
-      ready plants
+  - message: Frank's Funky Fertilizer in the NutriVend, a new way to make freaky kitchen ready plants
     type: Add
   id: 10186
   time: '2026-09-25T03:51:31.0000000+00:00'
@@ -2785,16 +2608,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45454
 - author: whatston3
   changes:
-  - message: Syringes can now be used to inject/draw from monkey cubes and dehydrated
-      space carp.
+  - message: Syringes can now be used to inject/draw from monkey cubes and dehydrated space carp.
     type: Add
   id: 10188
   time: '2026-09-25T14:57:25.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45500
 - author: Cabin-keeper
   changes:
-  - message: Bloodstream multiplier is now 1.2x instead of 2x, bringing total blood
-      volume to 720u instead of 1200u
+  - message: Bloodstream multiplier is now 1.2x instead of 2x, bringing total blood volume to 720u instead of 1200u
     type: Tweak
   id: 10189
   time: '2026-09-26T13:11:59.0000000+00:00'
@@ -2808,8 +2629,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46194
 - author: ketufaispikinut
   changes:
-  - message: Elder headslugs and wizards can now spawn as midrounds during dynamic
-      rounds.
+  - message: Elder headslugs and wizards can now spawn as midrounds during dynamic rounds.
     type: Fix
   - message: Xenoborgs can now spawn during dynamic rounds.
     type: Fix
@@ -2818,8 +2638,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46199
 - author: LowFatBananamilk
   changes:
-  - message: Mobs without proper hands can no longer switch settings on the electric
-      grill.
+  - message: Mobs without proper hands can no longer switch settings on the electric grill.
     type: Fix
   id: 10192
   time: '2026-09-27T16:26:54.0000000+00:00'
@@ -2833,8 +2652,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46201
 - author: SlamBamActionman
   changes:
-  - message: Energy shotgun's stun projectiles now deal less stamina damage to be
-      in line with other stun damage options.
+  - message: Energy shotgun's stun projectiles now deal less stamina damage to be in line with other stun damage options.
     type: Tweak
   - message: Bolas can now be removed faster, and slow down slightly less.
     type: Tweak
@@ -2847,8 +2665,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46207
 - author: 11BelowStudio
   changes:
-  - message: Zombies won't lose their hands! (they are too clumsy to do anything useful
-      with them)
+  - message: Zombies won't lose their hands! (they are too clumsy to do anything useful with them)
     type: Tweak
   - message: Zombies can now leave lockers.
     type: Fix
@@ -2857,20 +2674,16 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45721
 - author: aada
   changes:
-  - message: Station maps have had their construction graph updated, and broken maps
-      can now contain their electronics for easy repair.
+  - message: Station maps have had their construction graph updated, and broken maps can now contain their electronics for easy repair.
     type: Add
   id: 10196
   time: '2026-09-27T19:35:15.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45625
 - author: portfiend
   changes:
-  - message: Tool-refinable objects, such as glass shards, uniforms, tower-cap logs,
-      and dead animals now have an examine tooltip hint as to what tool is used to
-      refine them.
+  - message: Tool-refinable objects, such as glass shards, uniforms, tower-cap logs, and dead animals now have an examine tooltip hint as to what tool is used to refine them.
     type: Add
-  - message: The verb for cutting a dead animal for meat has been changed from "Slice"
-      to "Butcher".
+  - message: The verb for cutting a dead animal for meat has been changed from "Slice" to "Butcher".
     type: Tweak
   id: 10197
   time: '2026-09-28T12:00:28.0000000+00:00'
@@ -2884,8 +2697,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46200
 - author: Xale
   changes:
-  - message: Eggs that hatch while in a container will now try placing the newborn
-      in the same container.
+  - message: Eggs that hatch while in a container will now try placing the newborn in the same container.
     type: Fix
   id: 10199
   time: '2026-10-01T18:50:01.0000000+00:00'
@@ -2899,8 +2711,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46264
 - author: Mehnix
   changes:
-  - message: Slime cube boxes can now be purchased from cargo, and slime cubes made
-      at a biocube fabricator.
+  - message: Slime cube boxes can now be purchased from cargo, and slime cubes made at a biocube fabricator.
     type: Add
   id: 10201
   time: '2026-10-01T19:11:45.0000000+00:00'
@@ -2927,8 +2738,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46277
 - author: themias, whatston3
   changes:
-  - message: The dragon's fireball now shoots out faster when moving away from the
-      user.
+  - message: The dragon's fireball now shoots out faster when moving away from the user.
     type: Add
   id: 10204
   time: '2026-10-02T02:12:35.0000000+00:00'
@@ -2949,8 +2759,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45482
 - author: 11BelowStudio
   changes:
-  - message: Gave the Quartermaster a dress variant of their formal suit. It's so
-      easy to wear, a monkey can do it!
+  - message: Gave the Quartermaster a dress variant of their formal suit. It's so easy to wear, a monkey can do it!
     type: Add
   id: 10207
   time: '2026-10-02T14:17:01.0000000+00:00'
@@ -2999,9 +2808,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45784
 - author: qwerltaz
   changes:
-  - message: Rat kings, vent critters, Bluespace artifacts, gas leaks, closet skeletons,
-      and other station events no longer happen on the automated trade station or
-      other locations outside the station.
+  - message: Rat kings, vent critters, Bluespace artifacts, gas leaks, closet skeletons, and other station events no longer happen on the automated trade station or other locations outside the station.
     type: Fix
   id: 10214
   time: '2026-10-03T19:33:10.0000000+00:00'
@@ -3015,8 +2822,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46122
 - author: Dogbone10
   changes:
-  - message: EMT belts, janibelts and botanical belts can carry additional kinds of
-      items relevant to those roles.
+  - message: EMT belts, janibelts and botanical belts can carry additional kinds of items relevant to those roles.
     type: Tweak
   id: 10216
   time: '2026-10-04T06:56:20.0000000+00:00'
@@ -3039,24 +2845,21 @@ Entries:
   changes:
   - message: Microwaves should work slightly smoother.
     type: Fix
-  - message: Microwave recipes that use stack ingredients, like topicals, should be
-      more consistent.
+  - message: Microwave recipes that use stack ingredients, like topicals, should be more consistent.
     type: Fix
   id: 10219
   time: '2026-10-04T23:53:16.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/43129
 - author: whatston3
   changes:
-  - message: The mothership core should now be able to view xenoborgs on its camera
-      monitor normally.
+  - message: The mothership core should now be able to view xenoborgs on its camera monitor normally.
     type: Fix
   id: 10220
   time: '2026-10-05T00:25:15.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45928
 - author: whatston3
   changes:
-  - message: Syndicate and wizard communications consoles should now be able to make
-      announcements off-station.
+  - message: Syndicate and wizard communications consoles should now be able to make announcements off-station.
     type: Fix
   id: 10221
   time: '2026-10-05T02:12:49.0000000+00:00'
@@ -3070,16 +2873,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46172
 - author: 0-Anon
   changes:
-  - message: Space cats and Syndicats now fit in pet carriers and Vims like regular
-      cats do.
+  - message: Space cats and Syndicats now fit in pet carriers and Vims like regular cats do.
     type: Fix
   id: 10223
   time: '2026-10-05T04:08:58.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46324
 - author: perryprog
   changes:
-  - message: Mob pathfinding is greatly improved when dealing with various obstacles.
-      Happy slime hunting!
+  - message: Mob pathfinding is greatly improved when dealing with various obstacles. Happy slime hunting!
     type: Add
   id: 10224
   time: '2026-10-05T06:46:47.0000000+00:00'
@@ -3093,8 +2894,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46235
 - author: Ewanderer
   changes:
-  - message: Sentient Vending Machines can now radio service. Ask for restocks. Or
-      become a standing comedian.
+  - message: Sentient Vending Machines can now radio service. Ask for restocks. Or become a standing comedian.
     type: Tweak
   id: 10226
   time: '2026-10-05T15:30:12.0000000+00:00'
@@ -3115,24 +2915,21 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46336
 - author: 0-Anon
   changes:
-  - message: Capped the amount of Genetic Ancestor Reinforcements that can be bought
-      in an uplink to 3, and reduced their cost.
+  - message: Capped the amount of Genetic Ancestor Reinforcements that can be bought in an uplink to 3, and reduced their cost.
     type: Tweak
   id: 10229
   time: '2026-10-05T19:57:38.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46325
 - author: 4RH1T3CT0R7
   changes:
-  - message: Nuclear operative reinforcements are now listed as nuclear operatives
-      on the round end screen instead of "Team Antagonist".
+  - message: Nuclear operative reinforcements are now listed as nuclear operatives on the round end screen instead of "Team Antagonist".
     type: Fix
   id: 10230
   time: '2026-10-06T03:01:28.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46084
 - author: Xale
   changes:
-  - message: Cooking ingredient containers such as flour bags now have examinable
-      contents when opened.
+  - message: Cooking ingredient containers such as flour bags now have examinable contents when opened.
     type: Tweak
   - message: Olive oil and mayonnaise bottles are now closable.
     type: Tweak
@@ -3141,8 +2938,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/43031
 - author: Xale
   changes:
-  - message: Vape now works properly with activation hotkeys such as "Activate item
-      in hand".
+  - message: Vape now works properly with activation hotkeys such as "Activate item in hand".
     type: Fix
   id: 10232
   time: '2026-10-06T03:58:03.0000000+00:00'
@@ -3162,21 +2958,18 @@ Entries:
     type: Add
   - message: Blushing clown masks have been renamed to blushing clown wig and mask(s).
     type: Tweak
-  - message: Security mime and clown masks, banana clown masks, and deathsquad gas
-      masks no longer cut off Vulpkanin snouts.
+  - message: Security mime and clown masks, banana clown masks, and deathsquad gas masks no longer cut off Vulpkanin snouts.
     type: Fix
   id: 10234
   time: '2026-10-06T05:35:54.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45874
 - author: matriotic
   changes:
-  - message: The performer's outfit has been redesigned. It has new sprites, a new
-      name, and a new description.
+  - message: The performer's outfit has been redesigned. It has new sprites, a new name, and a new description.
     type: Tweak
   - message: Added a series of outfits for virtual singers.
     type: Add
-  - message: In the theatrical performances crate, one of the random outfits from
-      the virtual singers series now replaces the performer’s outfit.
+  - message: In the theatrical performances crate, one of the random outfits from the virtual singers series now replaces the performer’s outfit.
     type: Tweak
   - message: Added a new order in Cargo for all outfits from the virtual singers series.
     type: Add
@@ -3201,11 +2994,9 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46171
 - author: portfiend
   changes:
-  - message: Tofu slices and chanterelle mushrooms can now be added to sequential
-      burgers and tacos.
+  - message: Tofu slices and chanterelle mushrooms can now be added to sequential burgers and tacos.
     type: Add
-  - message: Cutlets, cabbages, tomatoes (regular, blue, blood) and chili peppers
-      (regular, chilly) now have new sprites when they are stacked on burgers.
+  - message: Cutlets, cabbages, tomatoes (regular, blue, blood) and chili peppers (regular, chilly) now have new sprites when they are stacked on burgers.
     type: Add
   - message: The top bun in a sequential burger stack is now slightly thicker.
     type: Tweak
@@ -3214,16 +3005,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46107
 - author: aada
   changes:
-  - message: Tricordrazine now causes you to take slightly more damage while metabolizing
-      it.
+  - message: Tricordrazine now causes you to take slightly more damage while metabolizing it.
     type: Tweak
   id: 10239
   time: '2026-10-06T06:24:13.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45657
 - author: TrixxedHeart
   changes:
-  - message: The material silo UI now lists machines and materials in 2 panels side-by-side
-      instead of stacked atop each other.
+  - message: The material silo UI now lists machines and materials in 2 panels side-by-side instead of stacked atop each other.
     type: Tweak
   id: 10240
   time: '2026-10-06T14:11:39.0000000+00:00'
@@ -3259,8 +3048,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/43166
 - author: SirWarock
   changes:
-  - message: PDA cartridges now take priority over the ID slot when alt + clicking
-      to eject them!
+  - message: PDA cartridges now take priority over the ID slot when alt + clicking to eject them!
     type: Tweak
   id: 10244
   time: '2026-10-07T06:22:51.0000000+00:00'
@@ -3274,8 +3062,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46358
 - author: mikeysaurus
   changes:
-  - message: Accessibility settings now include an option to preview your chat messages
-      above your character as you type it.
+  - message: Accessibility settings now include an option to preview your chat messages above your character as you type it.
     type: Add
   id: 10246
   time: '2026-10-07T07:44:19.0000000+00:00'
@@ -3298,11 +3085,9 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45600
 - author: SirWarock
   changes:
-  - message: Added Waypointers - They'll show you where nearby wrecks or the station
-      is!
+  - message: Added Waypointers - They'll show you where nearby wrecks or the station is!
     type: Add
-  - message: Added the waypointers to the dragon! They can now easily find the station
-      and their rifts!
+  - message: Added the waypointers to the dragon! They can now easily find the station and their rifts!
     type: Tweak
   id: 10249
   time: '2026-10-07T16:34:30.0000000+00:00'
@@ -3316,11 +3101,9 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46364
 - author: SirWarock
   changes:
-  - message: Added a T1 research to print lights cheaply via light packages, containing
-      10 of each light for 80% of the cost.
+  - message: Added a T1 research to print lights cheaply via light packages, containing 10 of each light for 80% of the cost.
     type: Add
-  - message: Light boxes have been turned into light packages. Click on a light replacer
-      with them to refill the replacer!
+  - message: Light boxes have been turned into light packages. Click on a light replacer with them to refill the replacer!
     type: Tweak
   id: 10251
   time: '2026-10-07T19:57:23.0000000+00:00'
@@ -3334,11 +3117,9 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/42773
 - author: ScarKy0
   changes:
-  - message: Changelings can now buy the Hemotoxin Sting! A fast acting, very obivous
-      and very loud sting that causes extensive bleeding.
+  - message: Changelings can now buy the Hemotoxin Sting! A fast acting, very obivous and very loud sting that causes extensive bleeding.
     type: Add
-  - message: Hemorrhinol has been changed. Instead of increasing bleeding rate it
-      directly removes blood and causes bleeding.
+  - message: Hemorrhinol has been changed. Instead of increasing bleeding rate it directly removes blood and causes bleeding.
     type: Tweak
   id: 10253
   time: '2026-10-07T20:31:46.0000000+00:00'
@@ -3366,38 +3147,31 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44990
 - author: ketufaispikinut
   changes:
-  - message: Added the changeling's horror form, a short-duration berserker form that
-      is mostly unkillable.
+  - message: Added the changeling's horror form, a short-duration berserker form that is mostly unkillable.
     type: Add
   - message: Fleshtomb is now twice as fast to engulf corpses.
     type: Tweak
-  - message: Changelings can no longer buy the screech, as it was moved to the horror
-      form.
+  - message: Changelings can no longer buy the screech, as it was moved to the horror form.
     type: Remove
   id: 10257
   time: '2026-10-09T01:32:11.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45167
 - author: 11BelowStudio
   changes:
-  - message: Welded doors will no longer get unwelded and opened when doorjacked or
-      hit by the greytide virus (they will still get bolted!).
+  - message: Welded doors will no longer get unwelded and opened when doorjacked or hit by the greytide virus (they will still get bolted!).
     type: Fix
-  - message: Welded doors will flash 'access denied' lights if bumped into by someone
-      without access.
+  - message: Welded doors will flash 'access denied' lights if bumped into by someone without access.
     type: Fix
   id: 10258
   time: '2026-10-09T17:01:19.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45907
 - author: Mehnix
   changes:
-  - message: Added craftable Makeshift ID Cards, capable of faking names, jobs, and
-      job icons. But can't store access.
+  - message: Added craftable Makeshift ID Cards, capable of faking names, jobs, and job icons. But can't store access.
     type: Add
-  - message: The uplink-purchasable Syndicate ID Card is now "Adaptive", and can change
-      its name, job, and job icon.
+  - message: The uplink-purchasable Syndicate ID Card is now "Adaptive", and can change its name, job, and job icon.
     type: Tweak
-  - message: the "Supercompact AI Chip" is now more generically named the "Makeshift
-      Microcontroller"
+  - message: the "Supercompact AI Chip" is now more generically named the "Makeshift Microcontroller"
     type: Tweak
   id: 10259
   time: '2026-10-09T17:51:51.0000000+00:00'
@@ -3448,19 +3222,16 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46395
 - author: Mehnix
   changes:
-  - message: Syndicate Reinforcements now cost 9 TC (from 11), but are limited to
-      a maximum buy of two.
+  - message: Syndicate Reinforcements now cost 9 TC (from 11), but are limited to a maximum buy of two.
     type: Tweak
-  - message: Syndicate Reinforcement loadouts have changed to be more consistent and
-      have a few new tricks
+  - message: Syndicate Reinforcement loadouts have changed to be more consistent and have a few new tricks
     type: Tweak
   id: 10266
   time: '2026-10-11T23:55:11.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46384
 - author: Bonaout
   changes:
-  - message: Tactical Maid Headbands moved from the SyndieDrobe's emagged inventory
-      to its hacked inventory.
+  - message: Tactical Maid Headbands moved from the SyndieDrobe's emagged inventory to its hacked inventory.
     type: Fix
   id: 10267
   time: '2026-10-11T23:57:31.0000000+00:00'
@@ -3474,8 +3245,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46378
 - author: SheplyRam
   changes:
-  - message: Gas filters and mixers can now be built in the secondary and ternary
-      configurations directly.
+  - message: Gas filters and mixers can now be built in the secondary and ternary configurations directly.
     type: Fix
   id: 10269
   time: '2026-10-12T23:11:23.0000000+00:00'
@@ -3489,16 +3259,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46315
 - author: H3rD3m1s3MyR1s3
   changes:
-  - message: Changing the name or job title on a worn ID now updates how you appear
-      with your face covered.
+  - message: Changing the name or job title on a worn ID now updates how you appear with your face covered.
     type: Fix
   id: 10271
   time: '2026-10-14T15:34:43.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46440
 - author: 11BelowStudio
   changes:
-  - message: Holy water can now be used alongside water to rehydrate dehydrated items
-      (monkey cubes etc).
+  - message: Holy water can now be used alongside water to rehydrate dehydrated items (monkey cubes etc).
     type: Fix
   id: 10272
   time: '2026-10-14T17:43:27.0000000+00:00'
@@ -3507,24 +3275,21 @@ Entries:
   changes:
   - message: Miniozine and Ragorium - Chemicals to control non-sentient creatures
     type: Add
-  - message: Killer Tomatos are now bound by adding blood to their tray instead of
-      proximity
+  - message: Killer Tomatos are now bound by adding blood to their tray instead of proximity
     type: Tweak
   id: 10273
   time: '2026-10-14T18:53:07.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46245
 - author: eoineoineoin
   changes:
-  - message: Corpses can no longer be surprised by people jumping out of cardboard
-      boxes.
+  - message: Corpses can no longer be surprised by people jumping out of cardboard boxes.
     type: Fix
   id: 10274
   time: '2026-10-14T19:32:41.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46420
 - author: 11BelowStudio
   changes:
-  - message: Vending machine malfunctions will now affect a percentage of the vending
-      machines on the station, instead of a fixed range of quantities.
+  - message: Vending machine malfunctions will now affect a percentage of the vending machines on the station, instead of a fixed range of quantities.
     type: Tweak
   id: 10275
   time: '2026-10-14T20:16:00.0000000+00:00'
@@ -3538,16 +3303,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45895
 - author: Kickguy223
   changes:
-  - message: Reptile origin Changelings will no longer lose their wings while wearing
-      a Hardsuit as a Moth
+  - message: Reptile origin Changelings will no longer lose their wings while wearing a Hardsuit as a Moth
     type: Fix
   id: 10277
   time: '2026-10-15T01:28:08.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46448
 - author: Mehnix
   changes:
-  - message: Temperature Tolerance mutations can properly increase temperature again
-      and statistically favour useful results
+  - message: Temperature Tolerance mutations can properly increase temperature again and statistically favour useful results
     type: Fix
   id: 10278
   time: '2026-10-16T17:16:14.0000000+00:00'
@@ -3568,8 +3331,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46453
 - author: LowFatBananamilk
   changes:
-  - message: Candy bowl now holds less but is a storage which you can open its inventory
-      grid.
+  - message: Candy bowl now holds less but is a storage which you can open its inventory grid.
     type: Tweak
   - message: Candy bowl is now available in auto lathe and medical tech fab.
     type: Tweak
@@ -3578,8 +3340,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46354
 - author: coookies369
   changes:
-  - message: Spray nozzles can no longer absorb puddles while their backpack water
-      tank is full
+  - message: Spray nozzles can no longer absorb puddles while their backpack water tank is full
     type: Fix
   id: 10282
   time: '2026-10-16T22:25:02.0000000+00:00'
@@ -3593,8 +3354,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/44650
 - author: whatston3
   changes:
-  - message: Construction ghosts for offset objects like lights should now be positioned
-      correctly.
+  - message: Construction ghosts for offset objects like lights should now be positioned correctly.
     type: Fix
   id: 10284
   time: '2026-10-16T23:08:32.0000000+00:00'
@@ -3615,8 +3375,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45499
 - author: H3rD3m1s3MyR1s3
   changes:
-  - message: The guidebook now remembers your search and scroll position when switching
-      between entries.
+  - message: The guidebook now remembers your search and scroll position when switching between entries.
     type: Tweak
   id: 10287
   time: '2026-10-17T21:21:19.0000000+00:00'
@@ -3630,8 +3389,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46490
 - author: Sleezy079
   changes:
-  - message: Reagent grinders no longer have a sprite clipping issue on rotation and
-      highlighting.
+  - message: Reagent grinders no longer have a sprite clipping issue on rotation and highlighting.
     type: Fix
   id: 10289
   time: '2026-10-19T01:00:24.0000000+00:00'
@@ -3684,16 +3442,14 @@ Entries:
   changes:
   - message: The guidebook has Back and Forward buttons.
     type: Add
-  - message: Reopening the guidebook while on a rule page no longer shows "Select
-      an entry".
+  - message: Reopening the guidebook while on a rule page no longer shows "Select an entry".
     type: Fix
   id: 10296
   time: '2026-10-21T15:53:15.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46515
 - author: AndrewFenriz, MilenVolf
   changes:
-  - message: Biomass reclaimers now use drag-and-drop instead of climbing, fixing
-      insertion for clumsy mobs and adding feedback when a target cannot be processed.
+  - message: Biomass reclaimers now use drag-and-drop instead of climbing, fixing insertion for clumsy mobs and adding feedback when a target cannot be processed.
     type: Fix
   id: 10297
   time: '2026-10-21T18:18:17.0000000+00:00'
@@ -3707,25 +3463,21 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/45238
 - author: Hitlinemoss
   changes:
-  - message: Holy water now inherits almost all of the properties of "mundane" water,
-      making it usable for stuff like mopping puddles, cleaning pies off of faces,
-      etc.
+  - message: Holy water now inherits almost all of the properties of "mundane" water, making it usable for stuff like mopping puddles, cleaning pies off of faces, etc.
     type: Tweak
   id: 10299
   time: '2026-10-22T15:55:59.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46159
 - author: H3rD3m1s3MyR1s3
   changes:
-  - message: The Agent ID job icon groups now look like buttons and show which one
-      is selected.
+  - message: The Agent ID job icon groups now look like buttons and show which one is selected.
     type: Fix
   id: 10300
   time: '2026-10-22T16:59:39.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46418
 - author: ahandleman
   changes:
-  - message: Botany no longer grows Omnizine, but rather a precursor that can be refined
-      into Omnizine.
+  - message: Botany no longer grows Omnizine, but rather a precursor that can be refined into Omnizine.
     type: Tweak
   id: 10301
   time: '2026-10-22T21:26:20.0000000+00:00'
@@ -3767,16 +3519,14 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/42684
 - author: qwerltaz
   changes:
-  - message: Space carp now deal low damage to walls and other resistant structures,
-      instead of zero damage.
+  - message: Space carp now deal low damage to walls and other resistant structures, instead of zero damage.
     type: Tweak
   id: 10307
   time: '2026-10-24T01:48:39.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/45708
 - author: LowFatBananamilk
   changes:
-  - message: Defibrillator now acts consistently in healing asphyxiation even with
-      UBC entity.
+  - message: Defibrillator now acts consistently in healing asphyxiation even with UBC entity.
     type: Fix
   id: 10308
   time: '2026-10-24T02:04:25.0000000+00:00'
@@ -3836,8 +3586,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46514
 - author: hyperDelegate
   changes:
-  - message: Leporazine target temperature raised to 306.15k to allow it to stabilize
-      temperature more effectively on all species.
+  - message: Leporazine target temperature raised to 306.15k to allow it to stabilize temperature more effectively on all species.
     type: Fix
   id: 10316
   time: '2026-10-27T22:45:07.0000000+00:00'
@@ -3900,8 +3649,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46044
 - author: temm1e, Qwazori, ahandleman
   changes:
-  - message: Aloe Ignis and Dragon's Tail, two new aloe mutations with uses in treating
-      cold burns.
+  - message: Aloe Ignis and Dragon's Tail, two new aloe mutations with uses in treating cold burns.
     type: Add
   id: 10325
   time: '2026-10-29T20:07:13.0000000+00:00'
@@ -3936,31 +3684,25 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46566
 - author: SirWarock
   changes:
-  - message: Janitorial Trolleys now open up a radial menu, allowing quick access
-      to the contents! No need for right click menu!
+  - message: Janitorial Trolleys now open up a radial menu, allowing quick access to the contents! No need for right click menu!
     type: Add
   id: 10330
   time: '2026-10-31T21:05:17.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46121
 - author: 11BelowStudio
   changes:
-  - message: Secret stashes can once again secretly stash items of the same size as
-      the secret stash.
+  - message: Secret stashes can once again secretly stash items of the same size as the secret stash.
     type: Tweak
-  - message: Prevented the secret stashing of secret stashes, wrapped parcels, and
-      other storage items inside item-based secret stashes (toilets and plant pots
-      are unaffected).
+  - message: Prevented the secret stashing of secret stashes, wrapped parcels, and other storage items inside item-based secret stashes (toilets and plant pots are unaffected).
     type: Remove
   id: 10331
   time: '2026-11-02T04:01:27.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46471
 - author: Hitlinemoss
   changes:
-  - message: Freshly-spawned agent ID cards now have a job title of "Passenger" (matching
-      their job icon), rather than being blank.
+  - message: Freshly-spawned agent ID cards now have a job title of "Passenger" (matching their job icon), rather than being blank.
     type: Fix
-  - message: The "Sus" chameleon outfit will now also change your job title to "Sus"
-      (matching the job icon change), rather than "Passenger".
+  - message: The "Sus" chameleon outfit will now also change your job title to "Sus" (matching the job icon change), rather than "Passenger".
     type: Tweak
   id: 10332
   time: '2026-11-02T06:11:54.0000000+00:00'
@@ -3995,8 +3737,7 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46732
 - author: B_Kirill
   changes:
-  - message: Liquids can now be drawn from mop buckets and janitorial trolleys with
-      syringes.
+  - message: Liquids can now be drawn from mop buckets and janitorial trolleys with syringes.
     type: Fix
   id: 10337
   time: '2026-11-10T16:27:33.0000000+00:00'
@@ -4021,24 +3762,21 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46575
 - author: Nem
   changes:
-  - message: Paper has lower mass and will thus not provide a good reaction force
-      in zero grav
+  - message: Paper has lower mass and will thus not provide a good reaction force in zero grav
     type: Tweak
   id: 10340
   time: '2026-11-13T18:10:27.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46725
 - author: Plat251
   changes:
-  - message: Tesla Coils and Grounding Doors are now better at going through doors
-      and around corners.
+  - message: Tesla Coils and Grounding Doors are now better at going through doors and around corners.
     type: Tweak
   id: 10341
   time: '2026-11-15T18:02:31.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46738
 - author: aada
   changes:
-  - message: Melee wide-swings now always attack with the weapon's maximum attack
-      range. Previously attack range was partially dependent on mouse click location.
+  - message: Melee wide-swings now always attack with the weapon's maximum attack range. Previously attack range was partially dependent on mouse click location.
     type: Tweak
   id: 10342
   time: '2026-11-16T19:16:57.0000000+00:00'
@@ -4052,32 +3790,28 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46794
 - author: insoPL
   changes:
-  - message: Uncuffing failure results in longer timeout before you can uncuff yourself
-      again
+  - message: Uncuffing failure results in longer timeout before you can uncuff yourself again
     type: Tweak
   id: 10344
   time: '2026-11-17T22:27:45.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46787
 - author: ScarKy0
   changes:
-  - message: Changeling's Fleshtomb now starts with bonus DNA if the target has never
-      been fleshtombed before.
+  - message: Changeling's Fleshtomb now starts with bonus DNA if the target has never been fleshtombed before.
     type: Tweak
   id: 10345
   time: '2026-11-18T09:52:43.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46799
 - author: piskaczek
   changes:
-  - message: Changeling Devour/Extract Most objectives can now only roll if there
-      is at least 2 Changelings.
+  - message: Changeling Devour/Extract Most objectives can now only roll if there is at least 2 Changelings.
     type: Fix
   id: 10346
   time: '2026-11-18T21:49:37.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46817
 - author: piskaczek
   changes:
-  - message: Ghosts following Changelings will now automatically swap to and from
-      headslugs.
+  - message: Ghosts following Changelings will now automatically swap to and from headslugs.
     type: Tweak
   id: 10347
   time: '2026-11-18T22:59:28.0000000+00:00'
@@ -4091,48 +3825,8 @@ Entries:
   url: https://github.com/space-wizards/space-station-14/pull/46809
 - author: ahandleman
   changes:
-  - message: Christmas anomalies rely on holiday system now and automatically set
-      their time
+  - message: Christmas anomalies rely on holiday system now and automatically set their time
     type: Tweak
   id: 10349
   time: '2026-12-01T03:40:11.0000000+00:00'
   url: https://github.com/space-wizards/space-station-14/pull/46921
-- author: sablerti
-  changes:
-  - message: 'Ксенобиология: консоли управления и заказов, камеры наблюдения за слаймами,
-      сканер слаймов, ксенованакуум с баком, слаймо-упаковщик, ксенобаг, шприцы-nozzle,
-      измельчитель слаймов, переработчик обезьян.'
-    type: Add
-  - message: 'Зелья: мутация, смена пола и имени (через окно согласия), пересадка
-      разума, разум, огнестойкость, скорость, стероиды, стабилизатор, блюспейс-радио,
-      усилитель экстракта.'
-    type: Add
-  - message: Экстракты слаймов T0–T4, 22 вида, с реакциями.
-    type: Add
-  - message: ИИ слаймов с размножением и приручением, звуки, отображение стадии роста.
-    type: Add
-  - message: 'Новое тело слаймолюдей: кастомные кости, органы, глаза и маркировки.'
-    type: Add
-  - message: Блюспейс-кристалл как материал; полы bluespace/sepia, шейдеры bluespace/metallic/sepia,
-      рецепты латхе.
-    type: Add
-  - message: Гайдбук «Ксенобиология» с описанием реакций.
-    type: Add
-  - message: Иммунитет к погоде и давлению, ForcedStealth, GrantComponents, HealOnHolding,
-      эффекты ChangeFaction, DoSmoke, IgniteNearby, KnockdownNearby, ScrambleNearby,
-      RandomTeleportNearby, SpeciesChange.
-    type: Add
-  - message: Сущности с иммунитетом к давлению не получают баротравму.
-    type: Tweak
-  id: 10350
-  time: '2026-12-18T08:55:02.0000000+00:00'
-  url: https://github.com/Wormix-Station/space-station-14/pull/34
-- author: GleckBruh
-  changes:
-  - message: Новая причёска или борода берёт цвет текущей или последней снятой.
-    type: Fix
-  - message: Уши Вульпканинов можно снять.
-    type: Tweak
-  id: 10351
-  time: '2026-12-18T08:55:23.0000000+00:00'
-  url: https://github.com/Wormix-Station/space-station-14/pull/33
