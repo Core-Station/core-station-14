@@ -10,14 +10,6 @@ namespace Content.Server.Database.Migrations.Postgres
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.DropColumn(
-                name: "height",
-                table: "profile");
-
-            migrationBuilder.DropColumn(
-                name: "ooc_text",
-                table: "profile");
-
             migrationBuilder.AddColumn<int>(
                 name: "height",
                 table: "profile",

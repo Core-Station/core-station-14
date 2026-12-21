@@ -58,20 +58,6 @@ namespace Content.Server.Database.Migrations.Sqlite
                 type: "text",
                 nullable: false,
                 defaultValue: "");
-
-            migrationBuilder.AddColumn<int>(
-                name: "height",
-                table: "profile",
-                type: "INTEGER",
-                nullable: false,
-                defaultValue: 130);
-
-            migrationBuilder.AddColumn<string>(
-                name: "ooc_text",
-                table: "profile",
-                type: "TEXT",
-                nullable: false,
-                defaultValue: "");
         }
 
         /// <inheritdoc />
@@ -103,14 +89,6 @@ namespace Content.Server.Database.Migrations.Sqlite
 
             migrationBuilder.DropColumn(
                 name: "security_record",
-                table: "profile");
-
-            migrationBuilder.DropColumn(
-                name: "height",
-                table: "profile");
-
-            migrationBuilder.DropColumn(
-                name: "ooc_text",
                 table: "profile");
         }
     }
