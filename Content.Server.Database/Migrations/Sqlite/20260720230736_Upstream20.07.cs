@@ -58,8 +58,8 @@ namespace Content.Server.Database.Migrations.Sqlite
                 type: "text",
                 nullable: false,
                 defaultValue: "");
-
-            migrationBuilder.AddColumn<int>(
+				
+			migrationBuilder.AddColumn<int>(
                 name: "height",
                 table: "profile",
                 type: "INTEGER",
@@ -104,8 +104,8 @@ namespace Content.Server.Database.Migrations.Sqlite
             migrationBuilder.DropColumn(
                 name: "security_record",
                 table: "profile");
-
-            migrationBuilder.DropColumn(
+				
+			migrationBuilder.DropColumn(
                 name: "height",
                 table: "profile");
 
